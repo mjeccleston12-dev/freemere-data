@@ -1,0 +1,12 @@
+name: Diagnose
+on:
+  push:
+    branches: [main]
+    paths: ['pipeline/run-diag.txt']
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in 'https://environment.data.gov.uk/doc/bathing-water.json?_pageSize=100&_page=0&_properties=eubwidNotation' 'https://environment.data.gov.uk/doc/bathing-water.json?_pageSize=10' 'https://environment.data.gov.uk/data/bathing-water-quality/in-season/sample.json?_pageSize=1'; do
+            echo "== $u"; curl -s -m 120 -A "freemere-data (freemere.co.uk)" -D - -o body.txt -w "code %{http_code} time %{time_total}\n" "$u" | grep -iE "^HTTP|retry|code|server|x-cache|cf-"; head -c 300 body.txt; echo; done
