@@ -5,6 +5,9 @@ on:
   schedule:
     - cron: '*/15 * * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['pipeline/run-poll.txt']   # change this file to poll now
 concurrency:
   group: poll
   cancel-in-progress: false

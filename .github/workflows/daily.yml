@@ -8,6 +8,9 @@ on:
   schedule:
     - cron: '47 4 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['pipeline/run-daily.txt']   # change this file to run the build now
 concurrency:
   group: daily
   cancel-in-progress: false
