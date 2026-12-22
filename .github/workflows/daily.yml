@@ -23,14 +23,18 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           path: main
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: state
           path: state
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+        with:
+          ref: env
+          path: env
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
           cache: pip
@@ -42,13 +46,16 @@ jobs:
           cd w
           python build_live.py
           python build_ev.py
-          if TZ=Europe/London timeout 900 python outlook.py; then echo OUTLOOK=ok >> $GITHUB_ENV; else echo "::warning::Outlook failed, keeping the previous outlook.json"; rm -f outlook.json; fi
-          if timeout 600 python env_fetch.py && python check_env.py env.json; then echo ENV=ok >> $GITHUB_ENV; else echo "::warning::Environment Agency data failed, keeping the previous env.json"; rm -f env.json; fi
+          OUTLOOK=failed; ENV=failed
+          if TZ=Europe/London timeout 900 python outlook.py; then OUTLOOK=ok; else echo "::warning::Outlook failed, keeping the previous outlook.json"; rm -f outlook.json; fi
+          timeout 600 python env_fetch.py || true
+          [ -f env.json ] && python env_merge.py env.json ../env/env.json || true
+          if [ -f env.json ] && python check_env.py env.json; then ENV=ok; else echo "::warning::Environment Agency data failed, keeping the previous env.json"; rm -f env.json; fi
           mkdir -p ../out
           cp live.json ev.json dash_companies.csv dash_sites.csv ../out/
           [ -f outlook.json ] && cp outlook.json ../out/ || true
           [ -f env.json ] && cp env.json ../out/ || true
-          { date -u +%Y-%m-%dT%H:%MZ; echo "outlook=${OUTLOOK:-failed} env=${ENV:-failed} publish=$PUBLISH"; } > ../out/build.txt
+          { date -u +%Y-%m-%dT%H:%MZ; echo "outlook=$OUTLOOK env=$ENV publish=$PUBLISH"; python -c "import json;print(json.load(open('live.json'))['meta']['snapshot'])"; } > ../out/build.txt
       - name: Save outputs to the out branch
         run: bash main/pipeline/save_branch.sh out out "daily build"
       - name: Publish site data to main
