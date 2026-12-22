@@ -1,0 +1,63 @@
+# Daily build: turns the event log into the files the site reads (live.json, ev.json, outlook.json, env.json)
+# plus the dashboard CSVs. Replaces the daily build that ran on Michael's Mac.
+# Outputs always go to the "out" branch (one commit, history not kept); the daily Claude task reads the dashboard CSVs there.
+# PUBLISH=trial writes only to the out branch, for comparison with the Mac.
+# PUBLISH=main also commits the site files to main, which GitHub Pages serves to freemere.co.uk.
+name: Daily build
+on:
+  schedule:
+    - cron: '47 4 * * *'
+  workflow_dispatch:
+concurrency:
+  group: daily
+  cancel-in-progress: false
+permissions:
+  contents: write
+env:
+  PUBLISH: trial
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: main
+      - uses: actions/checkout@v4
+        with:
+          ref: state
+          path: state
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: main/pipeline/requirements.txt
+      - run: pip install -r main/pipeline/requirements.txt
+      - name: Build
+        run: |
+          rm -rf w && mkdir w && cp main/pipeline/* state/events.csv state/latest.json state/meta.json w/
+          cd w
+          python build_live.py
+          python build_ev.py
+          if TZ=Europe/London timeout 900 python outlook.py; then echo OUTLOOK=ok >> $GITHUB_ENV; else echo "::warning::Outlook failed, keeping the previous outlook.json"; rm -f outlook.json; fi
+          if timeout 600 python env_fetch.py && python check_env.py env.json; then echo ENV=ok >> $GITHUB_ENV; else echo "::warning::Environment Agency data failed, keeping the previous env.json"; rm -f env.json; fi
+          mkdir -p ../out
+          cp live.json ev.json dash_companies.csv dash_sites.csv ../out/
+          [ -f outlook.json ] && cp outlook.json ../out/ || true
+          [ -f env.json ] && cp env.json ../out/ || true
+          { date -u +%Y-%m-%dT%H:%MZ; echo "outlook=${OUTLOOK:-failed} env=${ENV:-failed} publish=$PUBLISH"; } > ../out/build.txt
+      - name: Save outputs to the out branch
+        run: bash main/pipeline/save_branch.sh out out "daily build"
+      - name: Publish site data to main
+        if: env.PUBLISH == 'main'
+        run: |
+          cd main
+          cp ../w/live.json ../w/ev.json .
+          [ -f ../w/outlook.json ] && cp ../w/outlook.json . || true
+          [ -f ../w/env.json ] && cp ../w/env.json . || true
+          git config user.name "mjeccleston12-dev"
+          git config user.email "365925327+mjeccleston12-dev@users.noreply.github.com"
+          git add live.json ev.json outlook.json env.json
+          git commit -q -m "Daily data $(date -u +%Y-%m-%d) (cloud build)" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 15; done
+          exit 1

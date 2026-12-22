@@ -1,0 +1,36 @@
+# Polls the water companies' storm overflow feeds every 15 minutes and folds them into the event log
+# kept on the "state" branch (replaces the poller that ran on Michael's Mac).
+name: Poll overflow feeds
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+concurrency:
+  group: poll
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: main
+          sparse-checkout: pipeline
+      - uses: actions/checkout@v4
+        with:
+          ref: state
+          path: state
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: main/pipeline/requirements.txt
+      - run: pip install -r main/pipeline/requirements.txt
+      - name: Poll
+        run: STATE=$PWD/state python main/pipeline/poll.py
+      - name: Save state (one commit, history not kept)
+        if: always()
+        run: bash main/pipeline/save_branch.sh state state "poll"
