@@ -51,7 +51,19 @@ if os.path.exists(ev_path):
         EV[(r.id, r.start)] = [r.co, r.end if isinstance(r.end, str) else '']
 latest = json.load(open(lt_path)) if os.path.exists(lt_path) else {}
 meta = json.load(open(mt_path)) if os.path.exists(mt_path) else {}
-TS = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
+# One-off import: events from another log (the Mac's events.csv) are merged in once, by the file's hash.
+BF = os.environ.get('BACKFILL', '')
+if BF and os.path.exists(BF):
+    import hashlib
+    h = hashlib.sha256(open(BF, 'rb').read()).hexdigest()[:16]
+    if h not in meta.get('backfilled', []):
+        nb = len(EV)
+        for r in pd.read_csv(BF, dtype=str).itertuples():
+            k, end = (r.id, r.start), (r.end if isinstance(r.end, str) else '')
+            if k not in EV or (end and not EV[k][1]): EV[k] = [r.co, end]
+        meta.setdefault('backfilled', []).append(h)
+        print(f'backfill {os.path.basename(BF)}: +{len(EV) - nb} events')
+TS =datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
 ok, failed, n0 = [], [], len(EV)
 for co, url, oid in FEEDS:
     try: feats = fetch(url, oid)

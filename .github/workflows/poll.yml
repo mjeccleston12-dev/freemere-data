@@ -38,7 +38,7 @@ jobs:
       - name: Poll on each quarter hour for about an hour, saving state after each poll
         run: |
           for i in 1 2 3 4; do
-            STATE=$PWD/state python main/pipeline/poll.py || echo "::warning::poll failed"
+            STATE=$PWD/state BACKFILL=$PWD/main/pipeline/backfill_events.csv python main/pipeline/poll.py || echo "::warning::poll failed"
             bash main/pipeline/save_branch.sh state state "poll" || echo "::warning::saving state failed"
             if [ $i -lt 4 ]; then sleep $(( 900 - $(date +%s) % 900 + 20 )); fi
           done
