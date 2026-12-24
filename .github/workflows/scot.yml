@@ -24,8 +24,7 @@ jobs:
       - name: Fetch the event log
         run: |
           mkdir -p scot_state
-          git -C main fetch -q origin scot-state:scot-state 2>/dev/null && git -C main --work-tree=$PWD/scot_state checkout scot-state -- . 2>/dev/null || echo "no scot-state branch yet"
-          rm -rf scot_state/.github 2>/dev/null || true
+          if git -C main fetch -q origin scot-state; then git -C main archive FETCH_HEAD | tar -x -C scot_state; else echo "no scot-state branch yet"; fi
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
