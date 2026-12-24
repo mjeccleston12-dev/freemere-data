@@ -4,7 +4,8 @@
 // tools/red_state.json (the previous run), then rewrites red_state.json with today's watched reds.
 const fs=require('fs'),path=require('path');const D=process.argv[2]||'.';
 const J=f=>{try{return JSON.parse(fs.readFileSync(path.join(D,f)))}catch(e){return null}};
-const bw=J('bw.json'),lv=J('live.json'),EV=J('ev.json');
+const bw=J('bw.json'),lv=J('live.json'),EV=J('ev.json'),slv=J('scot_live.json'),sev=J('scot_ev.json');
+if(lv&&slv)Object.assign(lv.live,slv.live);if(EV&&sev&&sev.base===EV.base)Object.assign(EV.ev,sev.ev);
 const DATA=bw.bw;
 if(lv)DATA.forEach(d=>d.ov.forEach(o=>{const x=lv.live[o.id];if(x){o.live={s:x[0],since:x[1],last:x[2]}}}));
 const pd=s=>{if(!s)return null;const m=/(\d+)-(\d+)-(\d+)[ T](\d+):(\d+)/.exec(s);return m?new Date(+m[1],+m[2]-1,+m[3],+m[4],+m[5]):null};

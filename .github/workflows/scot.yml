@@ -1,0 +1,47 @@
+# Polls Scottish Water's near real-time overflow feed every hour and publishes scot_live.json and scot_ev.json,
+# which the site merges with the English data. The event log is kept on the "scot-state" branch.
+name: Poll Scottish Water
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['pipeline/run-scot.txt']   # change this file to poll now
+concurrency:
+  group: scot
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          path: main
+      - name: Fetch the event log
+        run: |
+          mkdir -p scot_state
+          git -C main fetch -q origin scot-state:scot-state 2>/dev/null && git -C main --work-tree=$PWD/scot_state checkout scot-state -- . 2>/dev/null || echo "no scot-state branch yet"
+          rm -rf scot_state/.github 2>/dev/null || true
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: main/pipeline/requirements.txt
+      - run: pip install -r main/pipeline/requirements.txt
+      - name: Poll
+        run: STATE=$PWD/scot_state OUT=$PWD/main python main/pipeline/scot_poll.py
+      - name: Save the event log
+        run: bash main/pipeline/save_branch.sh scot_state scot-state "scot poll"
+      - name: Publish
+        run: |
+          cd main
+          git config user.name "mjeccleston12-dev"
+          git config user.email "365925327+mjeccleston12-dev@users.noreply.github.com"
+          git add scot_live.json scot_ev.json
+          git commit -q -m "Scottish Water data $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 15; done
+          exit 1
