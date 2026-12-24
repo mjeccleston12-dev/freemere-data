@@ -1,4 +1,7 @@
-# Polls the water companies' storm overflow feeds every 15 minutes and folds them into the event log
+# Polls the water companies' storm overflow feeds every 15 minutes. GitHub runs schedules irregularly (about every
+# 50 minutes in practice), so each run stays up for about an hour and polls on the quarter hours itself; the next
+# scheduled run waits in the queue (concurrency group) and starts when this one ends, so polling is continuous.
+# Formerly: polls the water companies' storm overflow feeds every 15 minutes and folds them into the event log
 # kept on the "state" branch (replaces the poller that ran on Michael's Mac).
 name: Poll overflow feeds
 on:
@@ -16,7 +19,7 @@ permissions:
 jobs:
   poll:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v5
         with:
@@ -32,8 +35,10 @@ jobs:
           cache: pip
           cache-dependency-path: main/pipeline/requirements.txt
       - run: pip install -r main/pipeline/requirements.txt
-      - name: Poll
-        run: STATE=$PWD/state python main/pipeline/poll.py
-      - name: Save state (one commit, history not kept)
-        if: always()
-        run: bash main/pipeline/save_branch.sh state state "poll"
+      - name: Poll on each quarter hour for about an hour, saving state after each poll
+        run: |
+          for i in 1 2 3 4; do
+            STATE=$PWD/state python main/pipeline/poll.py || echo "::warning::poll failed"
+            bash main/pipeline/save_branch.sh state state "poll" || echo "::warning::saving state failed"
+            if [ $i -lt 4 ]; then sleep $(( 900 - $(date +%s) % 900 + 20 )); fi
+          done
