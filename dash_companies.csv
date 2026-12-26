@@ -1,0 +1,10 @@
+company,monitors,offline_now,offline_over_30_days,offline_over_90_days,spilling_now,spilling_over_7_days,no_event_in_12_months,overflows_in_2024_26_history,with_dry_weather_spills,with_5plus_dry_weather_spills,monitor_review_flag_2025,low_operation_2025,feed_ids_in_history_pct,as_of
+Anglian Water,1438,41,17,13,0,0,140,1361,617,138,144,93,94.4,2026-12-26 05:15 GMT
+Northumbrian Water,1578,71,13,1,6,1,181,1414,336,26,334,155,88.3,2026-12-26 05:15 GMT
+Severn Trent Water,2417,4,1,0,2,2,363,2245,387,39,153,68,91.1,2026-12-26 05:15 GMT
+South West Water,1342,10,4,2,59,37,85,1248,280,43,140,38,92.3,2026-12-26 05:15 GMT
+Southern Water,1007,1,1,1,5,3,142,897,129,14,100,72,88.4,2026-12-26 05:15 GMT
+Thames Water,573,25,20,14,0,0,128,539,84,25,40,24,91.6,2026-12-26 05:15 GMT
+United Utilities,2255,41,16,12,43,4,326,2117,465,37,221,151,93.3,2026-12-26 05:15 GMT
+Wessex Water,1427,18,0,0,4,2,276,1210,93,9,236,28,82.8,2026-12-26 05:15 GMT
+Yorkshire Water,2177,50,7,4,1,1,312,2047,489,95,201,150,93.6,2026-12-26 05:15 GMT

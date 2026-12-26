@@ -1,0 +1,569 @@
+company,id,site,receiving_water,issue,since,days,spills_2025,dry_weather_2024_26
+Anglian Water,AWS00093,Blakesley Tps,,Offline over 30 days,2024-11-25,761,0.0,0.0
+Anglian Water,AWS00282,Cosgrove-Dogsmouth So Sso,,Offline over 30 days,2026-06-08,200,26.0,5.0
+Anglian Water,AWS00692,,,Offline over 30 days,2024-02-19,1040,,
+Anglian Water,AWS00416,Everdon Stw,,Offline over 30 days,2026-09-11,105,62.0,0.0
+Anglian Water,AWS01283,Station Rd Ps Haddenham,,Offline over 30 days,2026-09-01,116,23.0,0.0
+Anglian Water,AWS00747,Lt Chesterford-Tps,,Offline over 30 days,2026-08-27,120,0.0,0.0
+Anglian Water,AWS00232,Long Bennington-Church St Tps,,Offline over 30 days,2026-11-17,38,14.0,1.0
+Anglian Water,AWS00799,Lt Thetford-Main St Tps,,Offline over 30 days,2026-04-28,241,4.0,0.0
+Anglian Water,AWS00398,Norwich-Fye Bridge (N) Sso,,Offline over 30 days,2026-10-29,58,68.0,1.0
+Anglian Water,AWS01012,Promenade Sewer Storage Tank,,Offline over 30 days,2026-09-25,91,11.0,2.0
+Anglian Water,AWS01233,Peakirk-St Pegas Road Sso,,Offline over 30 days,2026-05-22,217,5.0,0.0
+Anglian Water,AWS01528,Gt Oakley-Wix Rd Sp,,Offline over 30 days,2026-10-13,73,1.0,1.0
+Anglian Water,AWS01326,Strubby Stw,,Offline over 30 days,2026-11-20,35,13.0,0.0
+Anglian Water,AWS01474,West Mersea Water Recycling Centre,,Offline over 30 days,2026-03-19,281,6.0,1.0
+Anglian Water,AWS00762,London Rd Ps Wymondham,,Offline over 30 days,2026-08-29,118,1.0,0.0
+Anglian Water,AWS01445,Waterbeach Stw,,Offline over 30 days,2025-11-14,406,3.0,0.0
+Anglian Water,AWS01463,Wells-Freeman St Ov,,Offline over 30 days,2026-08-27,120,3.0,1.0
+Severn Trent Water,SVT00328,,,Offline over 30 days,2026-11-05,50,,
+South West Water,SBB00389,East Allington Wwtw,,Offline over 30 days,2026-10-13,73,40.0,0.0
+South West Water,SBB00212,Castle Copse Pumping Station,,Offline over 30 days,2026-07-17,161,0.0,1.0
+South West Water,SBB00037,Abbotsham Stw_So_Abbotsham,,Offline over 30 days,2026-08-27,120,196.0,143.0
+South West Water,SBB00172,,,Offline over 30 days,2026-10-20,66,,
+Southern Water,SWS00552,,,Offline over 30 days,2026-06-17,191,,
+Thames Water,TWL00474,Alicia Avenue Cso,,Offline over 30 days,2026-05-08,232,1.0,0.0
+Thames Water,TWL00350,Riverside Stw,,Offline over 30 days,2026-10-11,75,1.0,0.0
+Thames Water,TWL00546,Deadmans Bridge Cso,,Offline over 30 days,2026-06-15,193,21.0,2.0
+Thames Water,TWL00575,Xx Cso,,Offline over 30 days,2026-07-15,163,49.0,3.0
+Thames Water,TWL00786,Winn Valley Sps Lb Redbridge 5 (St Albans Road) Tq40910111 Cso,,Offline over 30 days,2026-02-15,313,1.0,0.0
+Thames Water,TWL00803,Marston St Lawrence Sps,,Offline over 30 days,2026-06-28,180,29.0,3.0
+Thames Water,TWL00571,Fairfield Avenue Xx,,Offline over 30 days,2026-09-15,102,11.0,0.0
+Thames Water,TWL00500,Bute Street Xx,,Offline over 30 days,2026-07-22,157,12.0,6.0
+Thames Water,TWL00765,,,Offline over 30 days,2026-10-11,75,,
+Thames Water,TWL00636,,,Offline over 30 days,2026-06-18,190,0.0,0.0
+Thames Water,TWL00590,Grampian Gardens Cso,,Offline over 30 days,2026-10-26,60,18.0,0.0
+Thames Water,TWL00619,,,Offline over 30 days,2026-08-26,121,,
+Thames Water,TWL00704,Ruislip Road East,,Offline over 30 days,2026-07-28,150,4.0,0.0
+Thames Water,TWL00281,Cherwell Street (Banbury) Sps & Ssp,,Offline over 30 days,2026-11-24,31,4.0,0.0
+Thames Water,TWL00784,"Chigwell Road, Woodford Green",,Offline over 30 days,2026-07-31,147,3.0,0.0
+Thames Water,TWL00763,Wheathampstead Pumping Station,,Offline over 30 days,2026-11-24,31,3.0,0.0
+Thames Water,TWL00788,"Chigwell Road, Woodford Green",,Offline over 30 days,2026-03-18,282,30.0,0.0
+Thames Water,TWL00514,Chigwell Road / Langston Road,,Offline over 30 days,2026-10-06,81,19.0,0.0
+Thames Water,TWL00544,Dallow Road Jnc Lyndhurst Road,,Offline over 30 days,2026-08-13,134,2.0,0.0
+Thames Water,TWL00557,East Lane Cso 1,,Offline over 30 days,2026-09-21,96,5.0,0.0
+United Utilities,UUP01052,Kendal Wastewater Treatment Works,,Offline over 30 days,2026-10-15,71,82.0,0.0
+United Utilities,UUP02030,Grappenhall Resewerage Scheme,,Offline over 30 days,2026-07-17,161,1.0,3.0
+United Utilities,UUP01120,Lawton Gate Wwtw,,Offline over 30 days,2026-07-16,162,33.0,0.0
+United Utilities,UUP01926,Thewlis Street Cso,,Offline over 30 days,2026-05-17,222,38.0,0.0
+United Utilities,UUP00931,Heads Nook Wwtw,,Offline over 30 days,2026-11-17,38,22.0,2.0
+United Utilities,UUP02260,Gas Yard Pumping Station,,Offline over 30 days,2026-06-22,186,12.0,2.0
+United Utilities,UUP00748,Flixton Road Cso,,Offline over 30 days,2026-06-24,184,60.0,4.0
+United Utilities,UUP01381,Newbiggin Wwtw,,Offline over 30 days,2025-12-01,389,0.0,0.0
+United Utilities,UUP01070,Kingsley Wastewater Treatment Works,,Offline over 30 days,2026-10-18,68,30.0,0.0
+United Utilities,UUP00261,Blind Lane Cso 02627,,Offline over 30 days,2026-04-24,245,44.0,0.0
+United Utilities,UUP02068,Well Row Cso,,Offline over 30 days,2026-11-16,39,22.0,0.0
+United Utilities,UUP00168,Ravensmoor Ps,,Offline over 30 days,2025-05-01,603,31.0,3.0
+United Utilities,UUP01258,Marton North (Cassia) Wwtw,,Offline over 30 days,2025-01-15,709,0.0,0.0
+United Utilities,UUP00563,Crewe Wwtw,,Offline over 30 days,2026-07-29,149,63.0,0.0
+United Utilities,UUP00106,Alsager Wwtw,,Offline over 30 days,2026-02-02,326,19.0,0.0
+United Utilities,UUP02267,Ireby Wwtw,,Offline over 30 days,2024-11-19,766,0.0,1.0
+Northumbrian Water,NWL00275,Chester Le Street Stw,,Offline over 30 days,2026-11-19,37,8.0,1.0
+Northumbrian Water,NWL00569,Front Street (Town Hall) Cso,,Offline over 30 days,2026-11-24,32,16.0,0.0
+Northumbrian Water,NWL01297,Station Road/White Street Cso,,Offline over 30 days,2026-11-09,46,0.0,0.0
+Northumbrian Water,NWL00425,Dean Street (High Level) Cso,,Offline over 30 days,2026-09-28,88,2.0,0.0
+Northumbrian Water,NWL00709,Howdon (Adjacent A19 Roundabout)Cso,,Offline over 30 days,2026-11-22,33,1.0,0.0
+Northumbrian Water,NWL00649,Hartley Caravan Park Ps,,Offline over 30 days,2026-07-09,169,2.0,1.0
+Northumbrian Water,NWL01218,Snows Green Road Cso (Der010),,Offline over 30 days,2026-11-17,38,0.0,0.0
+Northumbrian Water,NWL01114,Riverside Cso,,Offline over 30 days,2026-11-22,33,6.0,0.0
+Northumbrian Water,NWL01468,Wear Chare Cso,,Offline over 30 days,2026-11-09,46,19.0,2.0
+Northumbrian Water,NWL00813,Low Fell Cso,,Offline over 30 days,2026-11-20,35,40.0,2.0
+Northumbrian Water,NWL01068,Quayside (Hillgate Street Cso),,Offline over 30 days,2026-11-22,34,1.0,0.0
+Northumbrian Water,NWL00700,Holywell House (Cso),,Offline over 30 days,2026-11-13,43,1.0,0.0
+Northumbrian Water,NWL01223,South Cleatlam Cso,,Offline over 30 days,2026-11-13,42,0.0,0.0
+Yorkshire Water,YWS00319,New Row/Cso,,Offline over 30 days,2025-01-01,724,0.0,0.0
+Yorkshire Water,YWS02029,,,Offline over 30 days,2026-11-22,34,,
+Yorkshire Water,YWS00710,Union Street Cso,,Offline over 30 days,2026-01-13,346,29.0,1.0
+Yorkshire Water,YWS00645,,,Offline over 30 days,2026-10-08,79,,
+Yorkshire Water,YWS00796,,,Offline over 30 days,2021-01-01,2185,,
+Yorkshire Water,YWS01536,Pinfold Lane Recreation Cso,,Offline over 30 days,2026-06-29,179,42.0,0.0
+Yorkshire Water,YWS01698,Bower Grn/Chestnut St/Myrtle St/,,Offline over 30 days,2026-11-21,35,78.0,1.0
+Severn Trent Water,SVT02001,Shenstone Sewage Treatment Works,,Spilling over 7 days,2026-12-18,7,1.0,0.0
+Severn Trent Water,SVT00558,Church Stretton Stw,,Spilling over 7 days,2026-12-16,9,162.0,69.0
+South West Water,SBB01392,Yeolmbridge Ps,,Spilling over 7 days,2026-12-17,8,96.0,0.0
+South West Water,SBB01179,Stoke Hill Wwtw,,Spilling over 7 days,2026-12-18,7,92.0,0.0
+South West Water,SBB01180,Stoke Hill Wwtw,,Spilling over 7 days,2026-12-17,8,135.0,0.0
+South West Water,SBB00495,Golberdon Stw,,Spilling over 7 days,2026-12-18,7,126.0,0.0
+South West Water,SBB00523,Gunnislake Wwtw,,Spilling over 7 days,2026-12-17,8,94.0,0.0
+South West Water,SBB00027,39 St Michaels Combined Sewer Of,,Spilling over 7 days,2026-12-17,8,153.0,8.0
+South West Water,SBB00526,Gwennap Wastewater Treatment Works,,Spilling over 7 days,2026-12-17,8,141.0,3.0
+South West Water,SBB00091,Beals Mill Pumping Station,,Spilling over 7 days,2026-12-17,8,77.0,0.0
+South West Water,SBB00658,Lamerton Stw,,Spilling over 7 days,2026-12-16,9,109.0,0.0
+South West Water,SBB00980,Praze An Beeble Stw,,Spilling over 7 days,2026-11-22,34,147.0,0.0
+South West Water,SBB00994,Pyworthy Sewage Treatment Works,,Spilling over 7 days,2026-12-12,13,146.0,2.0
+South West Water,SBB00224,Chacewater Stw,,Spilling over 7 days,2026-11-22,33,159.0,0.0
+South West Water,SBB00242,Cheriton Fitzpaine Wwtw,,Spilling over 7 days,2026-12-16,9,140.0,3.0
+South West Water,SBB00043,Altarnun Stw (Storm Tank),,Spilling over 7 days,2026-12-16,9,165.0,5.0
+South West Water,SBB00257,Chulmleigh Wwtw Sso,,Spilling over 7 days,2026-12-16,9,121.0,1.0
+South West Water,SBB00299,Commonmoor Stw,,Spilling over 7 days,2026-12-17,8,127.0,2.0
+South West Water,SBB00409,Egloskerry Stw,,Spilling over 7 days,2026-12-15,10,116.0,17.0
+South West Water,SBB00724,Lutton Stw,,Spilling over 7 days,2026-12-18,7,118.0,0.0
+South West Water,SBB00230,Chapel Car Park Pscso/Eo,,Spilling over 7 days,2026-12-18,7,82.0,0.0
+South West Water,SBB00148,Brayford Stw,,Spilling over 7 days,2026-11-17,39,172.0,8.0
+South West Water,SBB00537,Harbertonford Wwtw,,Spilling over 7 days,2026-12-18,7,120.0,2.0
+South West Water,SBB01124,St Cleer Wastewater Treatment Works,,Spilling over 7 days,2026-12-17,8,67.0,0.0
+South West Water,SBB00557,Heathfield Stw,,Spilling over 7 days,2026-12-16,9,106.0,0.0
+South West Water,SBB00825,Mylor Bridge Wwtw,,Spilling over 7 days,2026-12-18,7,83.0,0.0
+South West Water,SBB00769,Middle Marwood Stw_Sso_Marwood,,Spilling over 7 days,2026-12-17,8,0.0,0.0
+South West Water,SBB00515,Gratton Wastewater Treatment Works,,Spilling over 7 days,2026-12-18,7,143.0,0.0
+South West Water,SBB00957,Ponsanooth Stw Sso,,Spilling over 7 days,2026-12-15,10,126.0,10.0
+South West Water,SBB00789,Milton Abbot Wwtw,,Spilling over 7 days,2026-12-18,7,83.0,0.0
+South West Water,SBB00388,Dunsford Wwtw,,Spilling over 7 days,2026-12-16,9,110.0,0.0
+South West Water,SBB01121,Witheridge Stw_Sso_Witheridge,,Spilling over 7 days,2026-12-18,8,142.0,4.0
+South West Water,SBB00092,Beals Mill Wwtw,,Spilling over 7 days,2026-12-16,9,125.0,12.0
+South West Water,SBB00211,Carnon Downs Wwtw,,Spilling over 7 days,2026-12-16,9,21.0,0.0
+South West Water,SBB00617,Ivybridge Stw,,Spilling over 7 days,2026-12-18,7,84.0,0.0
+South West Water,SBB00761,Menheniot Wwtw,,Spilling over 7 days,2026-12-17,8,131.0,0.0
+South West Water,SBB01119,St Austell North Stw,,Spilling over 7 days,2026-12-17,8,86.0,0.0
+South West Water,SBB01120,St Austell Wwtw (Menagwins),,Spilling over 7 days,2026-12-17,8,106.0,1.0
+South West Water,SBB00311,Coulson Park Pumping Station,,Spilling over 7 days,2026-12-17,8,78.0,0.0
+Southern Water,SWS00544,Mannings Heath Wwtw,,Spilling over 7 days,2026-12-16,9,76.0,1.0
+Southern Water,SWS00803,Spot Lane Bearsted Ceo - 108855,,Spilling over 7 days,2026-10-13,73,0.0,0.0
+Southern Water,SWS00007,,,Spilling over 7 days,2026-09-28,88,,
+United Utilities,UUP00570,Crosby Garret Wwtw,,Spilling over 7 days,2026-12-15,10,159.0,0.0
+United Utilities,UUP01022,Ingleton Stw,,Spilling over 7 days,2026-12-14,11,146.0,0.0
+United Utilities,UUP01741,Shap Ps,,Spilling over 7 days,2026-12-15,10,120.0,0.0
+United Utilities,UUP00259,Blennerhasset Ww Pumping Station,,Spilling over 7 days,2026-12-09,16,172.0,1.0
+Wessex Water,WXW00478,Great Badminton Wwtw,,Spilling over 7 days,2026-12-16,9,92.0,0.0
+Wessex Water,WXW00208,Buckland Newton Wrc,,Spilling over 7 days,2026-12-16,9,108.0,1.0
+Northumbrian Water,NWL00924,Nenthead Stw,,Spilling over 7 days,2026-12-15,10,84.0,0.0
+Yorkshire Water,YWS02298,,,Spilling over 7 days,2026-12-15,10,,
+South West Water,SBB00037,Abbotsham Stw_So_Abbotsham,,"5 or more dry-weather spills, 2024 to 2026",,,196.0,143.0
+South West Water,SBB01268,Town Quay Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,198.0,122.0
+Yorkshire Water,YWS01719,Melton Stw,,"5 or more dry-weather spills, 2024 to 2026",,,245.0,98.0
+Severn Trent Water,SVT02251,Sutton On Trent (Cromwell) Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,125.0,98.0
+Northumbrian Water,NWL01418,Tyneside Cso (No B5/301),,"5 or more dry-weather spills, 2024 to 2026",,,121.0,93.0
+Thames Water,TWL00360,Savoy Street Cso,,"5 or more dry-weather spills, 2024 to 2026",,,6.0,81.0
+Thames Water,TWL00378,South Moreton,,"5 or more dry-weather spills, 2024 to 2026",,,137.0,81.0
+Severn Trent Water,SVT00558,Church Stretton Stw,,"5 or more dry-weather spills, 2024 to 2026",,,162.0,69.0
+South West Water,SBB01034,Roborough Stw,,"5 or more dry-weather spills, 2024 to 2026",,,143.0,68.0
+Southern Water,SWS00166,Chatham Hill Outside 425 Cso,,"5 or more dry-weather spills, 2024 to 2026",,,13.0,67.0
+Wessex Water,WXW00571,Hurdcott Wastewater Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,167.0,64.0
+Dwr Cymru Welsh Water,DCW00105,Shobdon Stw,,"5 or more dry-weather spills, 2024 to 2026",,,122.0,62.0
+South West Water,SBB01024,Rewe Wastewater Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,175.0,57.0
+Anglian Water,AWS00312,Cso'S In Leiston,,"5 or more dry-weather spills, 2024 to 2026",,,42.0,57.0
+Yorkshire Water,YWS01340,Beamsley Wastewater Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,120.0,56.0
+Wessex Water,WXW00993,Shrewton Water Recycling Centre,,"5 or more dry-weather spills, 2024 to 2026",,,116.0,55.0
+Anglian Water,AWS01027,Ramsey Stw,,"5 or more dry-weather spills, 2024 to 2026",,,145.0,52.0
+Southern Water,SWS00389,Ham Lane Lewes Settles Storm Tank,,"5 or more dry-weather spills, 2024 to 2026",,,155.0,51.0
+Southern Water,SWS00478,Kings Somborne Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,125.0,49.0
+Anglian Water,AWS00164,Buckden Stw,,"5 or more dry-weather spills, 2024 to 2026",,,66.0,47.0
+Southern Water,SWS00503,Lidsey Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,157.0,47.0
+United Utilities,UUP01163,Lock Lane Partington Cso,,"5 or more dry-weather spills, 2024 to 2026",,,216.0,45.0
+Anglian Water,AWS01213,Colchester-Greenstead Rd Ov,,"5 or more dry-weather spills, 2024 to 2026",,,47.0,45.0
+Thames Water,TWL00451,Willingale Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,55.0,45.0
+South West Water,SBB00597,Horns Cross Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,230.0,41.0
+Yorkshire Water,YWS01985,New Ellerby Stw,,"5 or more dry-weather spills, 2024 to 2026",,,41.0,37.0
+Thames Water,TWL00293,Marlborough Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,96.0,36.0
+Anglian Water,AWS00980,Pertenhall Stw,,"5 or more dry-weather spills, 2024 to 2026",,,80.0,35.0
+Anglian Water,AWS00839,Metheringham Stw,,"5 or more dry-weather spills, 2024 to 2026",,,55.0,32.0
+Anglian Water,AWS00746,Little Bytham Stw,,"5 or more dry-weather spills, 2024 to 2026",,,48.0,32.0
+Anglian Water,AWS01280,Sutton-Station Rd Ov,,"5 or more dry-weather spills, 2024 to 2026",,,43.0,32.0
+Yorkshire Water,YWS01559,Hollym Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,101.0,31.0
+Anglian Water,AWS00644,Ipswich Wolsey Street Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,66.0,30.0
+Anglian Water,AWS00950,Odell Stw,,"5 or more dry-weather spills, 2024 to 2026",,,10.0,30.0
+Anglian Water,AWS00207,Castle Street/High Street Combined Sewer Overflow,,"5 or more dry-weather spills, 2024 to 2026",,,35.0,29.0
+South West Water,SBB01342,West Down Stw,,"5 or more dry-weather spills, 2024 to 2026",,,135.0,29.0
+Anglian Water,AWS00429,Feltwell Stw,,"5 or more dry-weather spills, 2024 to 2026",,,12.0,29.0
+Anglian Water,AWS00852,Monks Eleigh Wrc,,"5 or more dry-weather spills, 2024 to 2026",,,4.0,29.0
+Anglian Water,AWS01182,Southend-Woodgrange Drive Cso 1,,"5 or more dry-weather spills, 2024 to 2026",,,13.0,28.0
+Anglian Water,AWS00370,Earls Colne Church Hill #3 Combined Sewer Overflow,,"5 or more dry-weather spills, 2024 to 2026",,,17.0,28.0
+Anglian Water,AWS00529,Grimsby-Pyewipe So Wrc,,"5 or more dry-weather spills, 2024 to 2026",,,155.0,28.0
+Anglian Water,AWS00982,Peterborough (Flag Fen) Stw,,"5 or more dry-weather spills, 2024 to 2026",,,31.0,28.0
+Yorkshire Water,YWS00198,Thorp Arch Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,54.0,28.0
+Yorkshire Water,YWS00543,,,"5 or more dry-weather spills, 2024 to 2026",,,0.0,27.0
+Anglian Water,AWS01232,Northampton-Duston Main Rd Sso,,"5 or more dry-weather spills, 2024 to 2026",,,29.0,27.0
+South West Water,SBB00170,Brompton Regis Stw,,"5 or more dry-weather spills, 2024 to 2026",,,97.0,27.0
+Anglian Water,AWS01466,Welton Stw (Northants),,"5 or more dry-weather spills, 2024 to 2026",,,99.0,27.0
+Anglian Water,AWS00004,Wellingborough-Rail Station Sso,,"5 or more dry-weather spills, 2024 to 2026",,,10.0,26.0
+Northumbrian Water,NWL00952,Newport Sewage Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,47.0,25.0
+Yorkshire Water,YWS01451,Hull Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,116.0,25.0
+Anglian Water,AWS01373,Thorpe Malsor Stw,,"5 or more dry-weather spills, 2024 to 2026",,,118.0,25.0
+Anglian Water,AWS00694,Kings Lynn-Millfleet So2 Ov,,"5 or more dry-weather spills, 2024 to 2026",,,46.0,25.0
+Anglian Water,AWS00552,Hallaton Stw,,"5 or more dry-weather spills, 2024 to 2026",,,155.0,25.0
+Anglian Water,AWS00037,Chelmsford-Avon Road Sso,,"5 or more dry-weather spills, 2024 to 2026",,,12.0,24.0
+Southern Water,SWS00832,Stone Green Stone In Oxney Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,71.0,24.0
+South West Water,SBB01407,Shop Stw_So_Shop,,"5 or more dry-weather spills, 2024 to 2026",,,243.0,24.0
+Yorkshire Water,YWS01375,Driffield Stw,,"5 or more dry-weather spills, 2024 to 2026",,,35.0,24.0
+Severn Trent Water,SVT01569,Mill Street Cso,,"5 or more dry-weather spills, 2024 to 2026",,,151.0,24.0
+Yorkshire Water,YWS00399,Kelfield Stw,,"5 or more dry-weather spills, 2024 to 2026",,,67.0,24.0
+Anglian Water,AWS00074,Belaugh Wrc,,"5 or more dry-weather spills, 2024 to 2026",,,10.0,23.0
+United Utilities,UUP00133,Armathwaite Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,68.0,22.0
+South West Water,SBB00540,Harewood Road Cso,,"5 or more dry-weather spills, 2024 to 2026",,,164.0,22.0
+Anglian Water,AWS00324,Deeping Water Recycling Centre,,"5 or more dry-weather spills, 2024 to 2026",,,53.0,22.0
+Severn Trent Water,SVT00886,Farndon Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,28.0,21.0
+Southern Water,SWS00023,Arundel Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,93.0,21.0
+Thames Water,TWL00167,East Shefford Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,102.0,21.0
+Anglian Water,AWS01186,Southend-Shoebury Ness Rd Sp,,"5 or more dry-weather spills, 2024 to 2026",,,69.0,21.0
+Yorkshire Water,YWS00569,Kexby Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,88.0,20.0
+United Utilities,UUP01679,Rockliffe Wwtw Rockc,,"5 or more dry-weather spills, 2024 to 2026",,,81.0,20.0
+Wessex Water,WXW01025,Sparkford Wrc,,"5 or more dry-weather spills, 2024 to 2026",,,74.0,20.0
+Yorkshire Water,YWS01982,Burton Fleming Stw,,"5 or more dry-weather spills, 2024 to 2026",,,29.0,20.0
+Anglian Water,AWS00216,Rayleigh-Cheapside Sso,,"5 or more dry-weather spills, 2024 to 2026",,,6.0,20.0
+Northumbrian Water,NWL00245,Cargo Fleet Stw  (Outlet B),,"5 or more dry-weather spills, 2024 to 2026",,,87.0,19.0
+Severn Trent Water,SVT01361,Lighthorne Heath Stw,,"5 or more dry-weather spills, 2024 to 2026",,,41.0,19.0
+Northumbrian Water,NWL00543,Felton Stw,,"5 or more dry-weather spills, 2024 to 2026",,,7.0,19.0
+United Utilities,UUP01656,Rilshaw Lane Ps,,"5 or more dry-weather spills, 2024 to 2026",,,21.0,18.0
+United Utilities,UUP02010,Wallasey Ww Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,165.0,18.0
+Anglian Water,AWS00123,Braintree-Skitts Mill Outlet B,,"5 or more dry-weather spills, 2024 to 2026",,,1.0,18.0
+Yorkshire Water,YWS00726,Alexander Street Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,32.0,18.0
+Yorkshire Water,YWS00911,Permit Applied For,,"5 or more dry-weather spills, 2024 to 2026",,,98.0,18.0
+Southern Water,SWS00163,Charles Street Strood Cso,,"5 or more dry-weather spills, 2024 to 2026",,,6.0,18.0
+Yorkshire Water,YWS01101,Wombwell Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,60.0,18.0
+Severn Trent Water,SVT00903,Findern Stw,,"5 or more dry-weather spills, 2024 to 2026",,,34.0,18.0
+Northumbrian Water,NWL00332,Cotherstone Stw,,"5 or more dry-weather spills, 2024 to 2026",,,161.0,17.0
+Northumbrian Water,NWL00049,Amble Waste Water Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,91.0,17.0
+Yorkshire Water,YWS00836,Plantation Drive Cso,,"5 or more dry-weather spills, 2024 to 2026",,,58.0,17.0
+South West Water,SBB00409,Egloskerry Stw,,"5 or more dry-weather spills, 2024 to 2026",,,116.0,17.0
+Wessex Water,WXW00695,Martinstown Ps,,"5 or more dry-weather spills, 2024 to 2026",,,130.0,17.0
+Yorkshire Water,YWS01044,Aldwark Moor Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,44.0,17.0
+South West Water,SBB00797,Monkleigh Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,62.0,17.0
+United Utilities,UUP01555,Plumbland Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,166.0,17.0
+Anglian Water,AWS01214,Colchester-Berechurch Rd,,"5 or more dry-weather spills, 2024 to 2026",,,23.0,16.0
+Yorkshire Water,YWS01419,Barnburgh/Stw,,"5 or more dry-weather spills, 2024 to 2026",,,17.0,16.0
+Severn Trent Water,SVT00693,Crowle - Scunthorpe Stw (Ssto),,"5 or more dry-weather spills, 2024 to 2026",,,51.0,16.0
+Anglian Water,AWS00144,Brightlingsea Overflow Lower Park Road,,"5 or more dry-weather spills, 2024 to 2026",,,20.0,16.0
+Yorkshire Water,YWS00284,Skelton On Ure Wpc Works,,"5 or more dry-weather spills, 2024 to 2026",,,101.0,16.0
+Anglian Water,AWS00463,Geddington Stw,,"5 or more dry-weather spills, 2024 to 2026",,,23.0,16.0
+Anglian Water,AWS00532,Grimston Stw,,"5 or more dry-weather spills, 2024 to 2026",,,9.0,16.0
+Anglian Water,AWS00516,Great Yarmouth Bryants Quay Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,64.0,16.0
+Yorkshire Water,YWS00928,Ravenfield Village Stw,,"5 or more dry-weather spills, 2024 to 2026",,,34.0,16.0
+Yorkshire Water,YWS00304,Boroughbridge Stw,,"5 or more dry-weather spills, 2024 to 2026",,,75.0,16.0
+South West Water,SBB00678,Lee Mill Stw,,"5 or more dry-weather spills, 2024 to 2026",,,116.0,16.0
+Severn Trent Water,SVT01561,Derby Road,,"5 or more dry-weather spills, 2024 to 2026",,,31.0,15.0
+Yorkshire Water,YWS00158,Ellerker Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,76.0,15.0
+Yorkshire Water,YWS00560,Barmby Moor Sps Cso,,"5 or more dry-weather spills, 2024 to 2026",,,94.0,15.0
+Anglian Water,AWS00994,Pitsea Stw,,"5 or more dry-weather spills, 2024 to 2026",,,19.0,15.0
+Anglian Water,AWS00256,Colchester St Albans Road Combined Sewer Overflow,,"5 or more dry-weather spills, 2024 to 2026",,,19.0,15.0
+Dwr Cymru Welsh Water,DCW00114,The Dingle Chester Cso,,"5 or more dry-weather spills, 2024 to 2026",,,66.0,15.0
+Anglian Water,AWS01493,Whitton Stw,,"5 or more dry-weather spills, 2024 to 2026",,,13.0,15.0
+Anglian Water,AWS00520,Skellingthorpe-Gardenfield Sp,,"5 or more dry-weather spills, 2024 to 2026",,,22.0,15.0
+Anglian Water,AWS00922,Norton Stw (Northants),,"5 or more dry-weather spills, 2024 to 2026",,,15.0,15.0
+Anglian Water,AWS00611,Hollowell Stw,,"5 or more dry-weather spills, 2024 to 2026",,,61.0,15.0
+Yorkshire Water,YWS00915,Tankersley Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,100.0,15.0
+Anglian Water,AWS01375,Thorrington Stw,,"5 or more dry-weather spills, 2024 to 2026",,,3.0,14.0
+Yorkshire Water,YWS01974,Wansford No. 2 Stw,,"5 or more dry-weather spills, 2024 to 2026",,,62.0,14.0
+Severn Trent Water,SVT00123,Ashby Rd/Stapenhill Rd Jcn Sso,,"5 or more dry-weather spills, 2024 to 2026",,,0.0,14.0
+Anglian Water,AWS00873,Nettleham Stw,,"5 or more dry-weather spills, 2024 to 2026",,,109.0,14.0
+Yorkshire Water,YWS00381,Langthorne Stw,,"5 or more dry-weather spills, 2024 to 2026",,,100.0,14.0
+South West Water,SBB00254,Chudleigh Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,90.0,14.0
+United Utilities,UUP01677,Rockcliffe Pumping Station Car0027,,"5 or more dry-weather spills, 2024 to 2026",,,73.0,14.0
+Yorkshire Water,YWS00292,Bishop Monkton Stw,,"5 or more dry-weather spills, 2024 to 2026",,,26.0,14.0
+Anglian Water,AWS00986,Peterborough Oundle Road Cso,,"5 or more dry-weather spills, 2024 to 2026",,,3.0,14.0
+Severn Trent Water,SVT00150,Avening Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,113.0,14.0
+Yorkshire Water,YWS01001,Market Weighton Stw,,"5 or more dry-weather spills, 2024 to 2026",,,41.0,14.0
+Yorkshire Water,YWS01027,Cold Kirby No2 Stw,,"5 or more dry-weather spills, 2024 to 2026",,,14.0,14.0
+South West Water,SBB01370,Winsham Wastewater Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,94.0,14.0
+Yorkshire Water,YWS00486,Kirby Misperton Stw,,"5 or more dry-weather spills, 2024 to 2026",,,56.0,14.0
+Thames Water,TWL00002,Abbess Roding Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,64.0,14.0
+Anglian Water,AWS00569,Haslingfield-Stw,,"5 or more dry-weather spills, 2024 to 2026",,,30.0,14.0
+Anglian Water,AWS01510,Wing Stw,,"5 or more dry-weather spills, 2024 to 2026",,,29.0,14.0
+Anglian Water,AWS01338,Diss-Shelfanger Rd Ov,,"5 or more dry-weather spills, 2024 to 2026",,,0.0,14.0
+Anglian Water,AWS00711,Lavendon Stw,,"5 or more dry-weather spills, 2024 to 2026",,,37.0,13.0
+Yorkshire Water,YWS00246,North Deighton Stw,,"5 or more dry-weather spills, 2024 to 2026",,,62.0,13.0
+Northumbrian Water,NWL00714,Howdon Stw,,"5 or more dry-weather spills, 2024 to 2026",,,120.0,13.0
+United Utilities,UUP01906,Temple Sowerby Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,124.0,13.0
+Anglian Water,AWS00648,Ipswich-Wherstead Rd Sp,,"5 or more dry-weather spills, 2024 to 2026",,,47.0,13.0
+Yorkshire Water,YWS00520,Malton Norton Sps,,"5 or more dry-weather spills, 2024 to 2026",,,90.0,13.0
+Anglian Water,AWS00641,Ingoldmells Stw,,"5 or more dry-weather spills, 2024 to 2026",,,72.0,13.0
+Dwr Cymru Welsh Water,DCW00048,Fownhope,,"5 or more dry-weather spills, 2024 to 2026",,,10.0,13.0
+Yorkshire Water,YWS01718,Gilberdyke Stw,,"5 or more dry-weather spills, 2024 to 2026",,,84.0,13.0
+Southern Water,SWS00633,Overton Wastewater Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,36.0,13.0
+United Utilities,UUP01556,Plumley Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,64.0,13.0
+Anglian Water,AWS00749,Little Downham Stw,,"5 or more dry-weather spills, 2024 to 2026",,,29.0,13.0
+United Utilities,UUP01408,North Wirral Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,164.0,13.0
+Severn Trent Water,SVT00291,Blakeney Stw (Ssto),,"5 or more dry-weather spills, 2024 to 2026",,,153.0,13.0
+South West Water,SBB00803,Morebath Stw,,"5 or more dry-weather spills, 2024 to 2026",,,91.0,13.0
+United Utilities,UUP02240,Tbc,,"5 or more dry-weather spills, 2024 to 2026",,,73.0,12.0
+Anglian Water,AWS00786,Lowestoft Belvedere Road Combined Sewer Overflow,,"5 or more dry-weather spills, 2024 to 2026",,,47.0,12.0
+Yorkshire Water,YWS01467,West Haddlesey/Stw,,"5 or more dry-weather spills, 2024 to 2026",,,0.0,12.0
+United Utilities,UUP02066,Weeton Wastewater Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,91.0,12.0
+Anglian Water,AWS00337,Dickleburgh-Rectory Rd Stw,,"5 or more dry-weather spills, 2024 to 2026",,,47.0,12.0
+Severn Trent Water,SVT01447,Lydney Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,178.0,12.0
+Severn Trent Water,SVT00537,Chilcote Rbc Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,72.0,12.0
+South West Water,SBB00626,Kenn And Kennford Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,124.0,12.0
+South West Water,SBB00092,Beals Mill Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,125.0,12.0
+Northumbrian Water,NWL00565,Foundry Lane No 3 Cso,,"5 or more dry-weather spills, 2024 to 2026",,,43.0,12.0
+Yorkshire Water,YWS00429,Flawith Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,53.0,12.0
+South West Water,SBB01033,Roberts Ope Cso,,"5 or more dry-weather spills, 2024 to 2026",,,38.0,12.0
+Anglian Water,AWS00455,Fritwell Stw,,"5 or more dry-weather spills, 2024 to 2026",,,22.0,12.0
+Yorkshire Water,YWS02188,Carcroft (New Street) Sps,,"5 or more dry-weather spills, 2024 to 2026",,,12.0,12.0
+Anglian Water,AWS00006,Wollaston A509 Roundabout Cso#1,,"5 or more dry-weather spills, 2024 to 2026",,,33.0,12.0
+Thames Water,TWL00292,Markyate Wastewater Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,155.0,12.0
+Severn Trent Water,SVT01567,Mill Lane Sps,,"5 or more dry-weather spills, 2024 to 2026",,,73.0,12.0
+Anglian Water,AWS00056,Barrington-Slid La #2 Ov,,"5 or more dry-weather spills, 2024 to 2026",,,14.0,11.0
+Dwr Cymru Welsh Water,DCW00036,Cso At Tarrington Stw,,"5 or more dry-weather spills, 2024 to 2026",,,23.0,11.0
+Yorkshire Water,YWS00484,Harome Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,113.0,11.0
+Anglian Water,AWS00012,Aldeburgh Stw,,"5 or more dry-weather spills, 2024 to 2026",,,64.0,11.0
+Yorkshire Water,YWS00639,Leyburn Wpc Works,,"5 or more dry-weather spills, 2024 to 2026",,,117.0,11.0
+Yorkshire Water,YWS01988,Royal Oak Rawcliffe Sps,,"5 or more dry-weather spills, 2024 to 2026",,,53.0,11.0
+Thames Water,TWL00211,Hampstead Norreys Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,33.0,11.0
+Thames Water,TWL00102,Cirencester Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,125.0,11.0
+Yorkshire Water,YWS01886,Hook Stw,,"5 or more dry-weather spills, 2024 to 2026",,,72.0,11.0
+Anglian Water,AWS00345,Donington Stw,,"5 or more dry-weather spills, 2024 to 2026",,,45.0,11.0
+Yorkshire Water,YWS01957,Bakehouse Lane/Cso,,"5 or more dry-weather spills, 2024 to 2026",,,4.0,11.0
+Severn Trent Water,SVT00263,Bidford On Avon Stw,,"5 or more dry-weather spills, 2024 to 2026",,,6.0,11.0
+Severn Trent Water,SVT02076,Snarestone Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,121.0,11.0
+Anglian Water,AWS00228,Church Brampton Sp,,"5 or more dry-weather spills, 2024 to 2026",,,35.0,11.0
+South West Water,SBB00423,Exbourne Stw,,"5 or more dry-weather spills, 2024 to 2026",,,84.0,11.0
+Anglian Water,AWS00287,Coveney Stw,,"5 or more dry-weather spills, 2024 to 2026",,,15.0,11.0
+Northumbrian Water,NWL00989,Ouseburn East Ps,,"5 or more dry-weather spills, 2024 to 2026",,,12.0,11.0
+Thames Water,TWL00024,Bampton Wastewater Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,82.0,11.0
+Anglian Water,AWS00001,Burton Latimer 21 King Rd Sso,,"5 or more dry-weather spills, 2024 to 2026",,,17.0,10.0
+Yorkshire Water,YWS02195,Rawcliffe Bridge Sps,,"5 or more dry-weather spills, 2024 to 2026",,,26.0,10.0
+Anglian Water,AWS00064,Bassingham Wrc,,"5 or more dry-weather spills, 2024 to 2026",,,48.0,10.0
+Anglian Water,AWS00983,Peterborough (Flag Fen) Stw,,"5 or more dry-weather spills, 2024 to 2026",,,30.0,10.0
+Anglian Water,AWS00955,Osbournby Stw,,"5 or more dry-weather spills, 2024 to 2026",,,29.0,10.0
+Anglian Water,AWS01526,Wivenhoe-Phillip Rd Ov,,"5 or more dry-weather spills, 2024 to 2026",,,4.0,10.0
+Yorkshire Water,YWS00549,Stamford Bridge Sps,,"5 or more dry-weather spills, 2024 to 2026",,,38.0,10.0
+Northumbrian Water,NWL00092,Barton Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,37.0,10.0
+United Utilities,UUP00068,Abbey Rd/Hollow Lane Cso,,"5 or more dry-weather spills, 2024 to 2026",,,143.0,10.0
+Thames Water,TWL00391,Stewkley Wastewater Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,143.0,10.0
+Thames Water,TWL00427,Wardington Sewage Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,54.0,10.0
+South West Water,SBB00957,Ponsanooth Stw Sso,,"5 or more dry-weather spills, 2024 to 2026",,,126.0,10.0
+South West Water,SBB00568,High Bickington Stw,,"5 or more dry-weather spills, 2024 to 2026",,,173.0,10.0
+Northumbrian Water,NWL00343,Craster South Sps,,"5 or more dry-weather spills, 2024 to 2026",,,61.0,10.0
+South West Water,SBB00054,Ashreigny Wwtw Cso,,"5 or more dry-weather spills, 2024 to 2026",,,167.0,10.0
+Northumbrian Water,NWL01143,Satley Stw,,"5 or more dry-weather spills, 2024 to 2026",,,50.0,10.0
+Anglian Water,AWS00878,Newnham Stw (Northants),,"5 or more dry-weather spills, 2024 to 2026",,,76.0,10.0
+Anglian Water,AWS00380,East Langton Stw,,"5 or more dry-weather spills, 2024 to 2026",,,78.0,10.0
+Anglian Water,AWS01196,Southery-Mill Drove Stw,,"5 or more dry-weather spills, 2024 to 2026",,,3.0,10.0
+Yorkshire Water,YWS01582,City Square Cso,,"5 or more dry-weather spills, 2024 to 2026",,,103.0,10.0
+Anglian Water,AWS00142,Brightlingsea - Spring Road Combined Sewer Overflow,,"5 or more dry-weather spills, 2024 to 2026",,,15.0,10.0
+Yorkshire Water,YWS01310,Church Lane Sps,,"5 or more dry-weather spills, 2024 to 2026",,,21.0,10.0
+Yorkshire Water,YWS01194,Ryedale Carr Lane Cso,,"5 or more dry-weather spills, 2024 to 2026",,,12.0,9.0
+Anglian Water,AWS01424,"Diss, Victoria Road Cso",,"5 or more dry-weather spills, 2024 to 2026",,,0.0,9.0
+Anglian Water,AWS01076,Thundersley-Jnc. Rushbottom Ln/Stansfield Rd Cso,,"5 or more dry-weather spills, 2024 to 2026",,,8.0,9.0
+Yorkshire Water,YWS01441,Goole Lock Hill Sps,,"5 or more dry-weather spills, 2024 to 2026",,,44.0,9.0
+Anglian Water,AWS01252,Blaston-St Giles Church Sso,,"5 or more dry-weather spills, 2024 to 2026",,,27.0,9.0
+Anglian Water,AWS00087,Biggleswade Water Recycling Centre,,"5 or more dry-weather spills, 2024 to 2026",,,0.0,9.0
+United Utilities,UUP02277,Tbc,,"5 or more dry-weather spills, 2024 to 2026",,,54.0,9.0
+United Utilities,UUP02049,Waters Meeting Road Cso 073Kz,,"5 or more dry-weather spills, 2024 to 2026",,,56.0,9.0
+Anglian Water,AWS01130,Sibbertoft Stw,,"5 or more dry-weather spills, 2024 to 2026",,,26.0,9.0
+Yorkshire Water,YWS00127,Stapleton Park Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,28.0,9.0
+Anglian Water,AWS00289,Cranford Stw,,"5 or more dry-weather spills, 2024 to 2026",,,10.0,9.0
+Severn Trent Water,SVT00678,Creswell Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,59.0,9.0
+Anglian Water,AWS00827,Maylandsea Stw,,"5 or more dry-weather spills, 2024 to 2026",,,33.0,9.0
+Yorkshire Water,YWS00214,Weeton Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,92.0,9.0
+Anglian Water,AWS00274,Coningsby Stw,,"5 or more dry-weather spills, 2024 to 2026",,,38.0,9.0
+Anglian Water,AWS00498,Great Gidding Ps,,"5 or more dry-weather spills, 2024 to 2026",,,2.0,9.0
+Anglian Water,AWS01050,Galleywood Rignals Ln Ov,,"5 or more dry-weather spills, 2024 to 2026",,,9.0,9.0
+Southern Water,SWS00513,Littlehampton Wwps,,"5 or more dry-weather spills, 2024 to 2026",,,97.0,9.0
+Anglian Water,AWS00546,Ipswich-Hadleigh Rd Ov,,"5 or more dry-weather spills, 2024 to 2026",,,1.0,9.0
+Anglian Water,AWS01504,Willingham Stw,,"5 or more dry-weather spills, 2024 to 2026",,,59.0,9.0
+Northumbrian Water,NWL00246,Cargo Fleet Stw  (Outlet B),,"5 or more dry-weather spills, 2024 to 2026",,,81.0,9.0
+Dwr Cymru Welsh Water,DCW00127,Unknown,,"5 or more dry-weather spills, 2024 to 2026",,,4.0,9.0
+Anglian Water,AWS00859,Mundford Wrc,,"5 or more dry-weather spills, 2024 to 2026",,,0.0,9.0
+Yorkshire Water,YWS00398,The Esplanade York Cso,,"5 or more dry-weather spills, 2024 to 2026",,,101.0,9.0
+Northumbrian Water,NWL00184,Bran Sands Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,70.0,9.0
+South West Water,SBB00248,Chittlehamholt Stw,,"5 or more dry-weather spills, 2024 to 2026",,,72.0,9.0
+Anglian Water,AWS00681,Kings Lynn - Ferry Street Cso,,"5 or more dry-weather spills, 2024 to 2026",,,2.0,9.0
+Anglian Water,AWS00417,Benfleet Eversley Rd Cso,,"5 or more dry-weather spills, 2024 to 2026",,,1.0,9.0
+Anglian Water,AWS00292,Creaton Hospital Sm,,"5 or more dry-weather spills, 2024 to 2026",,,6.0,8.0
+Anglian Water,AWS00161,Broughton Stw (Northants),,"5 or more dry-weather spills, 2024 to 2026",,,8.0,8.0
+Anglian Water,AWS01447,Watton-Swaffham Road Tps,,"5 or more dry-weather spills, 2024 to 2026",,,1.0,8.0
+Yorkshire Water,YWS00055,Gowdall Pumping Station Cso,,"5 or more dry-weather spills, 2024 to 2026",,,30.0,8.0
+Anglian Water,AWS01149,Shenfield Sewer Sso,,"5 or more dry-weather spills, 2024 to 2026",,,11.0,8.0
+Severn Trent Water,SVT00221,Beckford Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,37.0,8.0
+Severn Trent Water,SVT00538,Chipperfield Road Cso,,"5 or more dry-weather spills, 2024 to 2026",,,90.0,8.0
+Yorkshire Water,YWS00097,Yws Unknown Sites Default,,"5 or more dry-weather spills, 2024 to 2026",,,25.0,8.0
+Wessex Water,WXW00337,Cranborne Water Recycling Centre,,"5 or more dry-weather spills, 2024 to 2026",,,23.0,8.0
+Severn Trent Water,SVT01168,Holt Heath Stw,,"5 or more dry-weather spills, 2024 to 2026",,,23.0,8.0
+Yorkshire Water,YWS00082,Howden Broad Ln/Cso,,"5 or more dry-weather spills, 2024 to 2026",,,0.0,8.0
+Wessex Water,WXW01351,Sutton Montis Inlet,,"5 or more dry-weather spills, 2024 to 2026",,,28.0,8.0
+United Utilities,UUP02276,Tbc,,"5 or more dry-weather spills, 2024 to 2026",,,14.0,8.0
+Anglian Water,AWS01105,Scawby Sewer Sso,,"5 or more dry-weather spills, 2024 to 2026",,,25.0,8.0
+South West Water,SBB00027,39 St Michaels Combined Sewer Of,,"5 or more dry-weather spills, 2024 to 2026",,,153.0,8.0
+Severn Trent Water,SVT02642,Wyaston Stw (Cso),,"5 or more dry-weather spills, 2024 to 2026",,,0.0,8.0
+South West Water,SBB00364,Diptford Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,111.0,8.0
+Anglian Water,AWS00461,Gayton Stw (S Northants),,"5 or more dry-weather spills, 2024 to 2026",,,14.0,8.0
+Anglian Water,AWS00606,Holcot Ps,,"5 or more dry-weather spills, 2024 to 2026",,,40.0,8.0
+Anglian Water,AWS00664,Jaywick New Stw,,"5 or more dry-weather spills, 2024 to 2026",,,52.0,8.0
+Yorkshire Water,YWS00593,Ruswarp Sewage Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,67.0,8.0
+Yorkshire Water,YWS00363,Myton On Swale Sewage Works,,"5 or more dry-weather spills, 2024 to 2026",,,60.0,8.0
+Anglian Water,AWS00226,Chippenham Stw,,"5 or more dry-weather spills, 2024 to 2026",,,7.0,8.0
+Thames Water,TWL00271,Little Milton Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,64.0,8.0
+Yorkshire Water,YWS00913,Permit Applied For,,"5 or more dry-weather spills, 2024 to 2026",,,69.0,8.0
+Thames Water,TWL00747,Thrale Road,,"5 or more dry-weather spills, 2024 to 2026",,,2.0,8.0
+Thames Water,TWL00047,Boddington Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,74.0,8.0
+Thames Water,TWL00235,Horley (Oxon) Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,22.0,8.0
+Yorkshire Water,YWS01000,Beverley Stw,,"5 or more dry-weather spills, 2024 to 2026",,,48.0,8.0
+Anglian Water,AWS00482,Gt Bentley-Thorrington Rd Sp,,"5 or more dry-weather spills, 2024 to 2026",,,0.0,8.0
+Thames Water,TWL00257,Kingston Bagpuize Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,32.0,8.0
+Anglian Water,AWS00198,Canvey Island Stw,,"5 or more dry-weather spills, 2024 to 2026",,,26.0,8.0
+Northumbrian Water,NWL00201,Broad Chare Cso,,"5 or more dry-weather spills, 2024 to 2026",,,43.0,8.0
+South West Water,SBB00148,Brayford Stw,,"5 or more dry-weather spills, 2024 to 2026",,,172.0,8.0
+South West Water,SBB00435,Exton South Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,108.0,8.0
+Yorkshire Water,YWS02270,Permit Applied For,,"5 or more dry-weather spills, 2024 to 2026",,,43.0,8.0
+Anglian Water,AWS00964,Over Stw,,"5 or more dry-weather spills, 2024 to 2026",,,11.0,8.0
+Yorkshire Water,YWS01989,Rawcliffe Bankside Stw,,"5 or more dry-weather spills, 2024 to 2026",,,61.0,8.0
+Thames Water,TWL00122,Cropredy Stw,,"5 or more dry-weather spills, 2024 to 2026",,,35.0,8.0
+Anglian Water,AWS00944,Norwich Sandy Lane Combined Sewer Overflow,,"5 or more dry-weather spills, 2024 to 2026",,,24.0,8.0
+Southern Water,SWS00926,West Wellow Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,101.0,8.0
+South West Water,SBB01264,Totnes Stw,,"5 or more dry-weather spills, 2024 to 2026",,,123.0,7.0
+Dwr Cymru Welsh Water,DCW00030,Crane Street Cso,,"5 or more dry-weather spills, 2024 to 2026",,,20.0,7.0
+Dwr Cymru Welsh Water,DCW00031,Unknown,,"5 or more dry-weather spills, 2024 to 2026",,,40.0,7.0
+Anglian Water,AWS00626,Humberstone-Humberstone Rd Sso,,"5 or more dry-weather spills, 2024 to 2026",,,41.0,7.0
+Yorkshire Water,YWS02121,Pear Tree Hollins/Cso,,"5 or more dry-weather spills, 2024 to 2026",,,66.0,7.0
+Anglian Water,AWS00204,Castle Ashby Stw,,"5 or more dry-weather spills, 2024 to 2026",,,8.0,7.0
+Anglian Water,AWS00524,Grendon Stw,,"5 or more dry-weather spills, 2024 to 2026",,,33.0,7.0
+Anglian Water,AWS00556,Hardwick-West Sp,,"5 or more dry-weather spills, 2024 to 2026",,,12.0,7.0
+Yorkshire Water,YWS00920,Kirk Smeaton/Stw,,"5 or more dry-weather spills, 2024 to 2026",,,0.0,7.0
+Yorkshire Water,YWS00752,Wortley East Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,38.0,7.0
+Yorkshire Water,YWS01080,Moor Lane Moorends Sps,,"5 or more dry-weather spills, 2024 to 2026",,,32.0,7.0
+Yorkshire Water,YWS01336,Marton Le Moor Stw,,"5 or more dry-weather spills, 2024 to 2026",,,114.0,7.0
+United Utilities,UUP01095,Laburnham Grove,,"5 or more dry-weather spills, 2024 to 2026",,,102.0,7.0
+United Utilities,UUP01266,Mayfield Drive Ps1 Cso 512Ez,,"5 or more dry-weather spills, 2024 to 2026",,,81.0,7.0
+United Utilities,UUP01393,Newearth Road Cso,,"5 or more dry-weather spills, 2024 to 2026",,,26.0,7.0
+United Utilities,UUP00289,Bousteads Grassings Cso,,"5 or more dry-weather spills, 2024 to 2026",,,60.0,7.0
+Anglian Water,AWS00595,Higham Ferrers-Northampton Rd,,"5 or more dry-weather spills, 2024 to 2026",,,9.0,7.0
+Yorkshire Water,YWS00571,Foston Stw,,"5 or more dry-weather spills, 2024 to 2026",,,36.0,7.0
+Yorkshire Water,YWS00628,Woolley Stw,,"5 or more dry-weather spills, 2024 to 2026",,,54.0,7.0
+South West Water,SBB00401,Ebford Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,98.0,7.0
+Yorkshire Water,YWS00445,Skeldergate Bridge Cso,,"5 or more dry-weather spills, 2024 to 2026",,,74.0,7.0
+United Utilities,UUP00306,Braystones Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,169.0,7.0
+Anglian Water,AWS00244,East Maintenance,,"5 or more dry-weather spills, 2024 to 2026",,,35.0,7.0
+Severn Trent Water,SVT00672,Crankley Point Stw,,"5 or more dry-weather spills, 2024 to 2026",,,8.0,7.0
+Yorkshire Water,YWS00324,Northallerton & Romanby Stw,,"5 or more dry-weather spills, 2024 to 2026",,,50.0,7.0
+Wessex Water,WXW00545,Hindon Wastewater Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,74.0,7.0
+Anglian Water,AWS00745,Little Bytham-Station Rd Sso,,"5 or more dry-weather spills, 2024 to 2026",,,13.0,7.0
+Yorkshire Water,YWS00084,Ampleforth Village Stw,,"5 or more dry-weather spills, 2024 to 2026",,,47.0,7.0
+Anglian Water,AWS01420,Upwood Stw,,"5 or more dry-weather spills, 2024 to 2026",,,16.0,7.0
+Yorkshire Water,YWS01483,Mappleton Sps,,"5 or more dry-weather spills, 2024 to 2026",,,48.0,7.0
+Yorkshire Water,YWS01110,Cherry Burton Stw,,"5 or more dry-weather spills, 2024 to 2026",,,13.0,7.0
+Northumbrian Water,NWL01245,South Wylam Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,50.0,6.0
+Northumbrian Water,NWL01240,South Shore Road East Pumping Stn,,"5 or more dry-weather spills, 2024 to 2026",,,62.0,6.0
+Northumbrian Water,NWL01377,The Swirle Cso,,"5 or more dry-weather spills, 2024 to 2026",,,19.0,6.0
+Anglian Water,AWS00269,Colsterworth Stw,,"5 or more dry-weather spills, 2024 to 2026",,,20.0,6.0
+Anglian Water,AWS00716,Laxfield Wrc Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,8.0,6.0
+United Utilities,UUP02180,Wreay Wwtw Wreay,,"5 or more dry-weather spills, 2024 to 2026",,,33.0,6.0
+Anglian Water,AWS01371,Thorney Stw,,"5 or more dry-weather spills, 2024 to 2026",,,16.0,6.0
+Anglian Water,AWS00127,Brant Broughton Stw,,"5 or more dry-weather spills, 2024 to 2026",,,23.0,6.0
+Anglian Water,AWS00948,Oakham Stw,,"5 or more dry-weather spills, 2024 to 2026",,,55.0,6.0
+Anglian Water,AWS01509,March-Windsor Drive Ov,,"5 or more dry-weather spills, 2024 to 2026",,,23.0,6.0
+Thames Water,TWL00043,Bletchingdon Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,32.0,6.0
+Thames Water,TWL00178,Fairford Stw,,"5 or more dry-weather spills, 2024 to 2026",,,107.0,6.0
+Dwr Cymru Welsh Water,DCW00012,Aldford Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,54.0,6.0
+Thames Water,TWL00385,Standlake,,"5 or more dry-weather spills, 2024 to 2026",,,98.0,6.0
+Thames Water,TWL00500,Bute Street Xx,,"5 or more dry-weather spills, 2024 to 2026",,,12.0,6.0
+Yorkshire Water,YWS00772,Askern Sewage Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,37.0,6.0
+Southern Water,SWS00231,Cso At Town Quay Ps Arundel,,"5 or more dry-weather spills, 2024 to 2026",,,20.0,6.0
+South West Water,SBB01324,Weare Giffard Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,115.0,6.0
+Dwr Cymru Welsh Water,DCW00027,Christleton Whitchurch Road Ps,,"5 or more dry-weather spills, 2024 to 2026",,,10.0,6.0
+United Utilities,UUP00480,Church Lane Crewe Cso,,"5 or more dry-weather spills, 2024 to 2026",,,64.0,6.0
+South West Water,SBB01160,St Thomas Street Cso,,"5 or more dry-weather spills, 2024 to 2026",,,23.0,6.0
+South West Water,SBB00773,Milbury Lane Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,11.0,6.0
+Yorkshire Water,YWS00548,Stamford Bridge North Sps,,"5 or more dry-weather spills, 2024 to 2026",,,62.0,6.0
+Dwr Cymru Welsh Water,DCW00108,St Briavels Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,136.0,6.0
+South West Water,SBB00579,Holcombe Rogus Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,75.0,6.0
+Northumbrian Water,NWL00296,Clevland Road C.S.O.,,"5 or more dry-weather spills, 2024 to 2026",,,28.0,6.0
+Anglian Water,AWS00471,Glooston Water Recycling Centre,,"5 or more dry-weather spills, 2024 to 2026",,,44.0,6.0
+Yorkshire Water,YWS00173,"Ben Rhydding (Ilkley) Wpc Works, St",,"5 or more dry-weather spills, 2024 to 2026",,,125.0,6.0
+Severn Trent Water,SVT01241,Kegworth Stw,,"5 or more dry-weather spills, 2024 to 2026",,,58.0,6.0
+Yorkshire Water,YWS00051,Cowick & Snaith Cso'S,,"5 or more dry-weather spills, 2024 to 2026",,,44.0,6.0
+Severn Trent Water,SVT00365,Broadoak Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,87.0,6.0
+Severn Trent Water,SVT01364,Lilbourne Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,50.0,6.0
+Yorkshire Water,YWS00338,Bedale Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,37.0,6.0
+Yorkshire Water,YWS01720,Melton Stw,,"5 or more dry-weather spills, 2024 to 2026",,,53.0,6.0
+Anglian Water,AWS00709,Langham Stw (Norfolk),,"5 or more dry-weather spills, 2024 to 2026",,,2.0,6.0
+Yorkshire Water,YWS00572,Pocklington Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,30.0,6.0
+Yorkshire Water,YWS00384,Fulford Sewage Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,94.0,6.0
+Yorkshire Water,YWS00391,Shipton Stw,,"5 or more dry-weather spills, 2024 to 2026",,,31.0,6.0
+South West Water,SBB00392,East Knowstone Stw,,"5 or more dry-weather spills, 2024 to 2026",,,102.0,6.0
+South West Water,SBB00252,Chudleigh Knighton Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,59.0,6.0
+Anglian Water,AWS00301,Needham Market-Crown St Ov 1,,"5 or more dry-weather spills, 2024 to 2026",,,12.0,6.0
+Severn Trent Water,SVT00166,Balsall Common Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,77.0,6.0
+Northumbrian Water,NWL01051,Portrack Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,52.0,6.0
+Anglian Water,AWS01258,St Neots - Market Square Cso,,"5 or more dry-weather spills, 2024 to 2026",,,14.0,6.0
+Yorkshire Water,YWS01537,Spring Avenue Cso,,"5 or more dry-weather spills, 2024 to 2026",,,45.0,6.0
+Anglian Water,AWS00091,Billinghay Stw,,"5 or more dry-weather spills, 2024 to 2026",,,48.0,6.0
+Anglian Water,AWS00172,Bugbrooke Stw,,"5 or more dry-weather spills, 2024 to 2026",,,21.0,6.0
+Severn Trent Water,SVT00547,Church Lawford Stw,,"5 or more dry-weather spills, 2024 to 2026",,,4.0,6.0
+United Utilities,UUP02117,Whitehaven Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,34.0,5.0
+Severn Trent Water,SVT00784,Dorsington Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,16.0,5.0
+Anglian Water,AWS01411,Turvey-Station Road Sp,,"5 or more dry-weather spills, 2024 to 2026",,,7.0,5.0
+Anglian Water,AWS01133,Sibsey Stw,,"5 or more dry-weather spills, 2024 to 2026",,,18.0,5.0
+Yorkshire Water,YWS01237,Old Earswick Sps,,"5 or more dry-weather spills, 2024 to 2026",,,20.0,5.0
+Anglian Water,AWS01110,Rochford-Scotts Hall Rd Sp,,"5 or more dry-weather spills, 2024 to 2026",,,0.0,5.0
+Southern Water,SWS00790,South Harting Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,97.0,5.0
+Severn Trent Water,SVT00827,Lydney - East Marsh Sps,,"5 or more dry-weather spills, 2024 to 2026",,,48.0,5.0
+Anglian Water,AWS01438,Waresley Stw,,"5 or more dry-weather spills, 2024 to 2026",,,12.0,5.0
+Anglian Water,AWS01336,Sutton - Sth Of The Row Cso,,"5 or more dry-weather spills, 2024 to 2026",,,5.0,5.0
+Yorkshire Water,YWS01513,Laithes Lane/Cso,,"5 or more dry-weather spills, 2024 to 2026",,,1.0,5.0
+Severn Trent Water,SVT01094,Haxey Stw,,"5 or more dry-weather spills, 2024 to 2026",,,51.0,5.0
+Anglian Water,AWS00742,Little Addington Stw,,"5 or more dry-weather spills, 2024 to 2026",,,0.0,5.0
+Wessex Water,WXW00119,Beckhampton Road Cso,,"5 or more dry-weather spills, 2024 to 2026",,,21.0,5.0
+Severn Trent Water,SVT00925,Frankton Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,83.0,5.0
+Severn Trent Water,SVT00049,Alfrick Clay Green Stw,,"5 or more dry-weather spills, 2024 to 2026",,,19.0,5.0
+Severn Trent Water,SVT00694,Crowle Stw,,"5 or more dry-weather spills, 2024 to 2026",,,56.0,5.0
+Yorkshire Water,YWS00029,Roundwood Glen No 2 Cso,,"5 or more dry-weather spills, 2024 to 2026",,,54.0,5.0
+Anglian Water,AWS00349,Downham Market Stw,,"5 or more dry-weather spills, 2024 to 2026",,,1.0,5.0
+United Utilities,UUP02110,Newhall Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,14.0,5.0
+Anglian Water,AWS00353,Drayton Parslow Stw,,"5 or more dry-weather spills, 2024 to 2026",,,55.0,5.0
+United Utilities,UUP02263,Hethersgill Stw,,"5 or more dry-weather spills, 2024 to 2026",,,76.0,5.0
+United Utilities,UUP02259,Ainsdale Wastewater Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,0.0,5.0
+United Utilities,UUP02175,Workington Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,124.0,5.0
+South West Water,SBB00043,Altarnun Stw (Storm Tank),,"5 or more dry-weather spills, 2024 to 2026",,,165.0,5.0
+Anglian Water,AWS00833,Melbourn Stw,,"5 or more dry-weather spills, 2024 to 2026",,,37.0,5.0
+Yorkshire Water,YWS00249,Darley Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,97.0,5.0
+Northumbrian Water,NWL00947,Newcastle Upon Tyne Cso,,"5 or more dry-weather spills, 2024 to 2026",,,22.0,5.0
+Anglian Water,AWS00282,Cosgrove-Dogsmouth So Sso,,"5 or more dry-weather spills, 2024 to 2026",,,26.0,5.0
+United Utilities,UUP01449,Off School Lane Cso (472Ji),,"5 or more dry-weather spills, 2024 to 2026",,,3.0,5.0
+Severn Trent Water,SVT02470,Waters Lane Cso,,"5 or more dry-weather spills, 2024 to 2026",,,10.0,5.0
+Yorkshire Water,YWS00233,Follifoot Sewage Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,28.0,5.0
+Severn Trent Water,SVT01764,Pasture Lock Cso,,"5 or more dry-weather spills, 2024 to 2026",,,52.0,5.0
+Severn Trent Water,SVT01799,Pitts Mill Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,51.0,5.0
+Anglian Water,AWS00707,Laceby Stw,,"5 or more dry-weather spills, 2024 to 2026",,,50.0,5.0
+United Utilities,UUP01659,Rivacre Valley Park Cso,,"5 or more dry-weather spills, 2024 to 2026",,,63.0,5.0
+United Utilities,UUP01480,Os 49 St Andrews Road Cso 38028,,"5 or more dry-weather spills, 2024 to 2026",,,71.0,5.0
+Anglian Water,AWS00797,Maidenhall Combined Sewer Overflow,,"5 or more dry-weather spills, 2024 to 2026",,,22.0,5.0
+Severn Trent Water,SVT01367,Lime Grove Walk/Bank Road Po Cso,,"5 or more dry-weather spills, 2024 to 2026",,,61.0,5.0
+Severn Trent Water,SVT01320,Langwith Cso,,"5 or more dry-weather spills, 2024 to 2026",,,39.0,5.0
+Wessex Water,WXW00875,Portbury Wharf Stw,,"5 or more dry-weather spills, 2024 to 2026",,,83.0,5.0
+Severn Trent Water,SVT01153,Hixon Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,15.0,5.0
+Yorkshire Water,YWS00034,Howden Stw,,"5 or more dry-weather spills, 2024 to 2026",,,74.0,5.0
+South West Water,SBB00466,Ford & Fairy Cross Stw,,"5 or more dry-weather spills, 2024 to 2026",,,81.0,5.0
+United Utilities,UUP01161,Liverpool Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,119.0,5.0
+United Utilities,UUP00769,Galloper Pool Ps,,"5 or more dry-weather spills, 2024 to 2026",,,18.0,5.0
+Anglian Water,AWS00407,March-Elwyn Rd/El Ct Ov,,"5 or more dry-weather spills, 2024 to 2026",,,7.0,5.0
+United Utilities,UUP01364,Chester Road (Middlewich) Ps (13510),,"5 or more dry-weather spills, 2024 to 2026",,,35.0,5.0
+South West Water,SBB00381,Dulverton Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,102.0,5.0
+Anglian Water,AWS00676,Kibworth Stw,,"5 or more dry-weather spills, 2024 to 2026",,,45.0,5.0
+South West Water,SBB00194,Burrington Stw,,"5 or more dry-weather spills, 2024 to 2026",,,127.0,5.0
+Northumbrian Water,NWL00413,Dalton Piercy Sps,,"5 or more dry-weather spills, 2024 to 2026",,,15.0,5.0
+Northumbrian Water,NWL00197,Bridge Street Sps,,"5 or more dry-weather spills, 2024 to 2026",,,10.0,5.0
+Yorkshire Water,YWS00442,Lendal Hill Combined Sewer Overflow,,"5 or more dry-weather spills, 2024 to 2026",,,88.0,5.0
+Yorkshire Water,YWS00426,Oulston Sewage Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,77.0,5.0
+Yorkshire Water,YWS00404,Kelfield Sewage Pumping Station,,"5 or more dry-weather spills, 2024 to 2026",,,64.0,5.0
+Yorkshire Water,YWS00586,Stainsacre Industrial Estate,,"5 or more dry-weather spills, 2024 to 2026",,,12.0,5.0
+Anglian Water,AWS00186,Caister - Pump Lane Water Recycling Centre,,"5 or more dry-weather spills, 2024 to 2026",,,73.0,5.0
+Yorkshire Water,YWS00521,Chandlers Wharf Sps,,"5 or more dry-weather spills, 2024 to 2026",,,23.0,5.0
+South West Water,SBB01155,St Neot Stw,,"5 or more dry-weather spills, 2024 to 2026",,,167.0,5.0
+South West Water,SBB00475,Fowey Wastewater Treatment Works,,"5 or more dry-weather spills, 2024 to 2026",,,72.0,5.0
+Northumbrian Water,NWL00592,Glasshouse Street Ps,,"5 or more dry-weather spills, 2024 to 2026",,,128.0,5.0
+United Utilities,UUP00369,Burnley Road Cso 099Bl,,"5 or more dry-weather spills, 2024 to 2026",,,67.0,5.0
+United Utilities,UUP00518,Cockerham Cso,,"5 or more dry-weather spills, 2024 to 2026",,,123.0,5.0
+Anglian Water,AWS00871,Lowestoft-Ness Point Tps,,"5 or more dry-weather spills, 2024 to 2026",,,56.0,5.0
+Northumbrian Water,NWL00498,Edmondsley Stw,,"5 or more dry-weather spills, 2024 to 2026",,,45.0,5.0
+Northumbrian Water,NWL00366,Cso At Blakewell Road,,"5 or more dry-weather spills, 2024 to 2026",,,30.0,5.0
+Dwr Cymru Welsh Water,DCW00076,Manhole 9 Cso,,"5 or more dry-weather spills, 2024 to 2026",,,50.0,5.0
+South West Water,SBB01156,St Newlyn East Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,74.0,5.0
+Southern Water,SWS00269,East Grimstead Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,64.0,5.0
+Southern Water,SWS00197,Constitution Hill Chatham Cso,,"5 or more dry-weather spills, 2024 to 2026",,,0.0,5.0
+South West Water,SBB01419,Halberton Stw Halberton,,"5 or more dry-weather spills, 2024 to 2026",,,64.0,5.0
+Yorkshire Water,YWS00783,Ackworth Stw,,"5 or more dry-weather spills, 2024 to 2026",,,51.0,5.0
+Yorkshire Water,YWS00861,Featherstone Lane (North) Sps,,"5 or more dry-weather spills, 2024 to 2026",,,16.0,5.0
+Yorkshire Water,YWS00929,Long Marston Wpc Works Storm Tanks,,"5 or more dry-weather spills, 2024 to 2026",,,42.0,5.0
+United Utilities,UUP00021,230 London Road Cso,,"5 or more dry-weather spills, 2024 to 2026",,,22.0,5.0
+Thames Water,TWL00389,Stanton Harcourt Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,42.0,5.0
+Dwr Cymru Welsh Water,DCW00032,Cso At Bromyard Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,4.0,5.0
+Dwr Cymru Welsh Water,DCW00002,Unknown,,"5 or more dry-weather spills, 2024 to 2026",,,57.0,5.0
+Anglian Water,AWS00927,Norwich - Ketts Hill,,"5 or more dry-weather spills, 2024 to 2026",,,34.0,5.0
+Thames Water,TWL00098,Church Hanborough Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,88.0,5.0
+Thames Water,TWL00103,Clanfield Wwtw,,"5 or more dry-weather spills, 2024 to 2026",,,14.0,5.0
+Anglian Water,AWS00536,Gt Easton-Bridgefoot Tps,,"5 or more dry-weather spills, 2024 to 2026",,,11.0,5.0
+Anglian Water,AWS00514,Gt Wratting-The Street Sp,,"5 or more dry-weather spills, 2024 to 2026",,,9.0,5.0
+Anglian Water,AWS00581,Ramsden Heath-Heath Rd Sp,,"5 or more dry-weather spills, 2024 to 2026",,,2.0,5.0
+Anglian Water,AWS00555,Hardingstone Sewerage Scheme,,"5 or more dry-weather spills, 2024 to 2026",,,12.0,5.0
+Yorkshire Water,YWS02118,Warren Lane Sheffield Cso,,"5 or more dry-weather spills, 2024 to 2026",,,30.0,5.0
+Anglian Water,AWS00045,Baldock Ps,,"5 or more dry-weather spills, 2024 to 2026",,,2.0,5.0
