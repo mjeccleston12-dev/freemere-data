@@ -34,15 +34,17 @@ let PG={};try{PG=JSON.parse(fs.readFileSync(path.join(D,'pages.js'),'utf8').repl
 const url=id=>PG[id]?'https://freemere.co.uk/'+PG[id]:'https://freemere.co.uk/#bw-'+id;
 const SP=path.join(D,'tools','feed_state.json');let S={};try{S=JSON.parse(fs.readFileSync(SP))}catch(e){}
 const first=!Object.keys(S).length,DRY=(OUT&&OUT.dry)||{},iso=now.toISOString(),RED=S.__red||[];
+const DRYLOG=S.__drylog||[],NEWRED=[];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let added=0,newlyRed=0;
 DATA.forEach(d=>{if(d.spot&&!PG[d.id])return;const st=S[d.id]||{items:[]},it=[];let c=null;
   if(!d.nolive){c=check(d);
     if(st.lv&&st.lv!==c.level)it.push([`${d.name}: ${H[c.level]} (was ${H[st.lv]})`,c.why.length?cap(c.why.join('; '))+'.':'No spills upstream are expected to reach it.']);
     else if(!st.lv)it.push([`${d.name}: ${H[c.level]}`,(first?'Freemere started this feed. ':'')+(c.why.length?cap(c.why.join('; '))+'.':'No spills upstream are expected to reach it.')]);
-    if(c.level==='red'&&st.lv&&st.lv!=='red'){RED.unshift([iso,d.id,d.name,c.why.join('; ')]);newlyRed++}
+    if(c.level==='red'&&st.lv&&st.lv!=='red'){RED.unshift([iso,d.id,d.name,c.why.join('; ')]);newlyRed++;NEWRED.push(d)}
     st.lv=c.level;
     const dry=d.ov.filter(o=>DRY[o.id]).map(o=>o.id),nd=d.ov.filter(o=>DRY[o.id]&&!(st.dry||[]).includes(o.id));
+    nd.forEach(o=>DRYLOG.unshift([iso,o.n,d.id,d.name,o.km]));
     if(nd.length)it.push([`${d.name}: dry-weather check`,nd.map(o=>`${o.n} (${o.km>=0.5?o.km+' km upstream':'close by'}) spilled after less than 1 mm of rain in the three days before`).join('; ')+'. Storm overflows are only meant to spill in heavy rain, so this is flagged for investigation. The rain figures are modelled and can miss a local shower.']);
     st.dry=dry}
   else{const fl=farmLv(d);
@@ -51,6 +53,7 @@ DATA.forEach(d=>{if(d.spot&&!PG[d.id])return;const st=S[d.id]||{items:[]},it=[];
     if(fl)st.fl=fl;st.started=1}
   it.forEach(([t,s])=>{st.items.unshift([iso,t,s]);added++});st.items=st.items.slice(0,20);S[d.id]=st});
 S.__red=RED.slice(0,50);
+S.__drylog=DRYLOG.filter(x=>new Date(x[0])>new Date(now-8*864e5)).slice(0,200);
 fs.writeFileSync(SP,JSON.stringify(S));
 const FD=path.join(D,'feeds');fs.mkdirSync(FD,{recursive:true});
 const atom=(id,title,link,self,entries)=>`<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><title>${esc(title)}</title><id>${esc(self)}</id><link rel="alternate" href="${esc(link)}"/><link rel="self" href="${esc(self)}"/><updated>${entries.length?entries[0][0]:iso}</updated><author><name>Freemere</name></author><rights>Estimates from public data, not a water test. See https://freemere.co.uk/how-we-know</rights>\n${entries.map(([t,ti,s,lk],i)=>`<entry><title>${esc(ti)}</title><id>${esc(self)}#${t}-${i}</id><updated>${t}</updated><link href="${esc(lk||link)}"/><summary>${esc(s)}</summary></entry>`).join('\n')}\n</feed>\n`;
@@ -58,3 +61,23 @@ const BASE='https://mjeccleston12-dev.github.io/freemere-data/feeds/';
 DATA.forEach(d=>{const sl=PG[d.id];if(!sl||!S[d.id])return;fs.writeFileSync(path.join(FD,sl+'.xml'),atom(d.id,`Freemere: ${d.name}`,url(d.id),BASE+sl+'.xml',S[d.id].items))});
 fs.writeFileSync(path.join(FD,'red.xml'),atom('red','Freemere: bathing waters newly showing Don’t swim','https://freemere.co.uk/',BASE+'red.xml',S.__red.map(([t,id,n,w])=>[t,`${n}: Don’t swim`,w?w+'.':'',url(id)])));
 console.log(`feeds: ${Object.keys(PG).length} bathing waters, ${added} new entries, ${newlyRed} newly red${first?', first run':''}`);
+// Draft today's Bluesky posts (posted from Michael's Mac by bsky_post.py). Safety: nothing on the first run,
+// nothing if the overflow data is over 6 hours old, and no red post if an unusual number turned red at once.
+(function(){const P=[];let held=null;const MO={January:0,February:1,March:2,April:3,May:4,June:5,July:6,August:7,September:8,October:9,November:10,December:11};
+  const m=lv&&/(\d+):(\d+) on (\d+) (\w+) (\d+)/.exec(lv.meta.snapshot||'');const snap=m?new Date(+m[5],MO[m[4]],+m[3],+m[1],+m[2]):null;
+  const nm=a=>a.length<=1?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];const short=u=>u.replace('https://','');
+  if(first)held='first run of the feeds';else if(!snap||now-snap>6*36e5)held='overflow data is more than 6 hours old ('+(lv&&lv.meta.snapshot)+')';
+  else{
+    if(NEWRED.length>25)held=NEWRED.length+' bathing waters turned red at once, which is unusual; check the data before posting';
+    else if(NEWRED.length){const names=NEWRED.map(d=>d.name),shown=names.slice(0,4),more=names.length-shown.length;
+      const link=NEWRED.length===1?url(NEWRED[0].id):'https://freemere.co.uk/';
+      let k=shown.length,text;do{const sh=names.slice(0,k),mo=names.length-k;text=`Newly showing Don't swim this morning: ${nm(mo?[...sh,mo+' more']:sh)}. Sewage from overflows upstream is likely in the water. Check before you go: ${short(link)}`;k--}while([...text].length>300&&k>0);
+      P.push({text,link})}
+    if(now.getDay()===1){const wk=DRYLOG.filter(x=>new Date(x[0])>new Date(now-7*864e5));
+      if(wk.length){const ov=[...new Set(wk.map(x=>x[1]))],ex=wk[0],link=url(ex[2]);
+        const mk=inc=>`Dry-weather check, past week: ${ov.length} storm overflow${ov.length>1?'s':''} near bathing waters spilled after under 1 mm of rain in three days${inc?`, including ${ex[1]} near ${ex[3]}`:''}. They are only meant to spill in heavy rain, so these are flagged for investigation. ${short(link)}`;
+        let text=mk(true);if([...text].length>300)text=mk(false);
+        P.push({text,link})}}}
+  P.splice(0,P.length,...P.filter(x=>[...x.text].length<=300));
+  fs.writeFileSync(path.join(D,'tools','posts.json'),JSON.stringify({made:iso,held,posts:P},null,1));
+  console.log(`posts: ${P.length} drafted${held?', held: '+held:''}`)})();
