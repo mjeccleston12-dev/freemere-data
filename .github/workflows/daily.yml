@@ -1,4 +1,4 @@
-# Daily build: turns the event log into the files the site reads (live.json, ev.json, outlook.json, env.json)
+# Daily build: turns the event log into the files the site reads (live.json, ev.json, outlook.json, farm.json, env.json)
 # plus the dashboard CSVs. Replaces the daily build that ran on Michael's Mac.
 # Outputs always go to the "out" branch (one commit, history not kept); the daily Claude task reads the dashboard CSVs there.
 # PUBLISH=trial writes only to the out branch, for comparison with the Mac.
@@ -48,6 +48,8 @@ jobs:
           python build_ev.py
           OUTLOOK=failed; ENV=failed
           if TZ=Europe/London timeout 900 python outlook.py; then OUTLOOK=ok; else echo "::warning::Outlook failed, keeping the previous outlook.json"; rm -f outlook.json; fi
+          FARM=failed
+          if TZ=Europe/London timeout 900 python farm_rain.py; then FARM=ok; else echo "::warning::Farm rain and wind failed, keeping the previous farm.json"; rm -f farm.json; fi
           timeout 600 python env_fetch.py || true
           [ -f env.json ] && python env_merge.py env.json ../env/env.json || true
           if [ -f env.json ] && python check_env.py env.json; then ENV=ok; else echo "::warning::Environment Agency data failed, keeping the previous env.json"; rm -f env.json; fi
@@ -55,7 +57,8 @@ jobs:
           cp live.json ev.json dash_companies.csv dash_sites.csv ../out/
           [ -f outlook.json ] && cp outlook.json ../out/ || true
           [ -f env.json ] && cp env.json ../out/ || true
-          { date -u +%Y-%m-%dT%H:%MZ; echo "outlook=$OUTLOOK env=$ENV publish=$PUBLISH"; python -c "import json;print(json.load(open('live.json'))['meta']['snapshot'])"; } > ../out/build.txt
+          [ -f farm.json ] && cp farm.json ../out/ || true
+          { date -u +%Y-%m-%dT%H:%MZ; echo "outlook=$OUTLOOK farm=$FARM env=$ENV publish=$PUBLISH"; python -c "import json;print(json.load(open('live.json'))['meta']['snapshot'])"; } > ../out/build.txt
       - name: Save outputs to the out branch
         run: bash main/pipeline/save_branch.sh out out "daily build"
       - name: Publish site data to main
@@ -65,9 +68,10 @@ jobs:
           cp ../w/live.json ../w/ev.json .
           [ -f ../w/outlook.json ] && cp ../w/outlook.json . || true
           [ -f ../w/env.json ] && cp ../w/env.json . || true
+          [ -f ../w/farm.json ] && cp ../w/farm.json . || true
           git config user.name "mjeccleston12-dev"
           git config user.email "365925327+mjeccleston12-dev@users.noreply.github.com"
-          git add live.json ev.json outlook.json env.json
+          git add live.json ev.json outlook.json env.json farm.json
           git commit -q -m "Daily data $(date -u +%Y-%m-%d) (cloud build)" || exit 0
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 15; done
           exit 1

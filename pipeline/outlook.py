@@ -44,6 +44,26 @@ for i in range(0, len(cells), 200):
     time.sleep(0.5)
 
 print("fetched",round(time.time()-t0),flush=True)
+# Dry-weather check: overflows spilling now, or that started a spill in the last two days, where the
+# modelled rain at the overflow was under 1 mm on the start day and the two days before, and under 20 mm
+# over the fortnight before that (so wet-winter groundwater spills are not flagged).
+dry = {}
+today = pd.Timestamp(dt.date.today())
+for u, r in S.iterrows():
+    x = live.get(u)
+    if not x: continue
+    st = x[1] if x[0] == 1 and x[1] else (x[2] if x[2] else None)
+    if not st: continue
+    t = pd.Timestamp(st[:10])
+    if x[0] != 1 and (today - t).days > 2: continue
+    s = rain.get((r.lat, r.lon))
+    if s is None: continue
+    r3 = s[(s.index >= t - pd.Timedelta(days=2)) & (s.index <= t)]
+    a14 = s[(s.index >= t - pd.Timedelta(days=16)) & (s.index < t - pd.Timedelta(days=2))]
+    if len(r3) < 3 or r3.isna().any() or len(a14) < 10: continue
+    if r3.sum() < 1.0 and a14.sum() < 20.0:
+        dry[u] = [st, round(float(r3.sum()), 1), round(float(a14.sum()), 1), int(x[0] == 1)]
+print("dry:", len(dry), "overflows flagged by the dry-weather check", flush=True)
 now = pd.Timestamp(dt.date.today()); days = [now + pd.Timedelta(days=1), now + pd.Timedelta(days=2)]
 rows = []
 for u, r in S.iterrows():
@@ -63,6 +83,6 @@ p2 = p1 * predict(M, a[X].values) + (1 - p1) * predict(M, b[X].values)
 out = {u: [round(float(x), 2), round(float(y), 2), round(float(r1), 1), round(float(r2), 1)]
        for u, x, y, r1, r2 in zip(d1.uid, p1, p2, d1.rain, d2.rain)}
 made = dt.datetime.now().strftime('%H:%M on %d %B %Y').lstrip('0')
-json.dump(dict(meta=dict(made=made, days=[str(d.date()) for d in days], model='Met Office forecast rain via Open-Meteo'), p=out),
+json.dump(dict(meta=dict(made=made, days=[str(d.date()) for d in days], model='Met Office forecast rain via Open-Meteo'), p=out, dry=dry),
           open('outlook.json', 'w'), separators=(',', ':'))
 print(f"outlook: {len(out)} overflows, {int((p1 >= 0.5).sum())} at 50% or more tomorrow, made {made}")
