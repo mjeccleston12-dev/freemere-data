@@ -17,7 +17,7 @@ concurrency:
 permissions:
   contents: write
 env:
-  PUBLISH: trial
+  PUBLISH: main
 jobs:
   build:
     runs-on: ubuntu-latest
