@@ -62,16 +62,20 @@ DATA.forEach(d=>{const sl=PG[d.id];if(!sl||!S[d.id])return;fs.writeFileSync(path
 fs.writeFileSync(path.join(FD,'red.xml'),atom('red','Freemere: bathing waters newly showing Don’t swim','https://freemere.co.uk/',BASE+'red.xml',S.__red.map(([t,id,n,w])=>[t,`${n}: Don’t swim`,w?w+'.':'',url(id)])));
 console.log(`feeds: ${Object.keys(PG).length} bathing waters, ${added} new entries, ${newlyRed} newly red${first?', first run':''}`);
 // Draft today's Bluesky posts (posted from Michael's Mac by bsky_post.py). Safety: nothing on the first run,
-// nothing if the overflow data is over 6 hours old, and no red post if an unusual number turned red at once.
+// nothing if the overflow data is over 6 hours old. A busy day (many newly red) gets one summary post naming the
+// best-known waters first; only an implausible number at once (over 150, about a fifth of all waters) is held.
 (function(){const P=[];let held=null;const MO={January:0,February:1,March:2,April:3,May:4,June:5,July:6,August:7,September:8,October:9,November:10,December:11};
   const m=lv&&/(\d+):(\d+) on (\d+) (\w+) (\d+)/.exec(lv.meta.snapshot||'');const snap=m?new Date(+m[5],MO[m[4]],+m[3],+m[1],+m[2]):null;
   const nm=a=>a.length<=1?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];const short=u=>u.replace('https://','');
   if(first)held='first run of the feeds';else if(!snap||now-snap>6*36e5)held='overflow data is more than 6 hours old ('+(lv&&lv.meta.snapshot)+')';
   else{
-    if(NEWRED.length>25)held=NEWRED.length+' bathing waters turned red at once, which is unusual; check the data before posting';
-    else if(NEWRED.length){const names=NEWRED.map(d=>d.name),shown=names.slice(0,4),more=names.length-shown.length;
+    if(NEWRED.length>150)held=NEWRED.length+' bathing waters turned red at once, which is implausibly many; check the data before posting';
+    else if(NEWRED.length){let W=[];try{W=JSON.parse(fs.readFileSync(path.join(D,'tools','watch.json'),'utf8'))}catch(e){}
+      const ord=[...NEWRED].sort((a,b)=>(W.includes(a.id)?0:1)-(W.includes(b.id)?0:1)),names=ord.map(d=>d.name);
       const link=NEWRED.length===1?url(NEWRED[0].id):'https://freemere.co.uk/';
-      let k=shown.length,text;do{const sh=names.slice(0,k),mo=names.length-k;text=`Newly showing Don't swim this morning: ${nm(mo?[...sh,mo+' more']:sh)}. Sewage from overflows upstream is likely in the water. Check before you go: ${short(link)}`;k--}while([...text].length>300&&k>0);
+      let k=Math.min(4,names.length),text;do{const sh=names.slice(0,k),mo=names.length-k;
+        text=names.length>5?`${names.length} bathing waters are newly showing Don't swim this morning, including ${nm(sh)}. Sewage from overflows upstream is likely in the water. Check before you go: ${short(link)}`
+          :`Newly showing Don't swim this morning: ${nm(mo?[...sh,mo+' more']:sh)}. Sewage from overflows upstream is likely in the water. Check before you go: ${short(link)}`;k--}while([...text].length>300&&k>0);
       P.push({text,link})}
     if(now.getDay()===1){const wk=DRYLOG.filter(x=>new Date(x[0])>new Date(now-7*864e5));
       if(wk.length){const ov=[...new Set(wk.map(x=>x[1]))],ex=wk[0],link=url(ex[2]);
