@@ -1,6 +1,6 @@
 // Usage: TZ=Europe/London node tools/feeds.js <dir with bw.json live.json ev.json pages.js [outlook.json farm.json]>
 // Writes an Atom feed per bathing water (feeds/<page slug>.xml) and feeds/red.xml (all newly red bathing waters),
-// adding an entry when a bathing water's check changes (OK to swim / Take care / Don't swim), when an overflow
+// adding an entry when a bathing water's check changes (No sewage expected / Take care / Don't swim), when an overflow
 // upstream is newly flagged by the dry-weather check, or when farm runoff becomes likely. Keeps state, about
 // bathing waters only, in tools/feed_state.json. Holds no information about readers.
 const fs=require('fs'),path=require('path');const D=process.argv[2]||'.';
@@ -29,7 +29,7 @@ function check(d){let act=0,rec=0,way=0,off=0;
   if(fl==='Likely')why.push('farm runoff likely after heavy rain');if(d.cls==='Poor')why.push('official rating Poor');
   return{level,why,fl}}
 const cap=t=>t.charAt(0).toUpperCase()+t.slice(1);
-const H={red:'Don’t swim',amber:'Take care',green:'OK to swim'};
+const H={red:'Don’t swim',amber:'Take care',green:'No sewage expected'};
 let PG={};try{PG=JSON.parse(fs.readFileSync(path.join(D,'pages.js'),'utf8').replace(/^[^{]*/,'').replace(/;\s*$/,''))}catch(e){}
 const url=id=>PG[id]?'https://freemere.co.uk/'+PG[id]:'https://freemere.co.uk/#bw-'+id;
 const SP=path.join(D,'tools','feed_state.json');let S={};try{S=JSON.parse(fs.readFileSync(SP))}catch(e){}
