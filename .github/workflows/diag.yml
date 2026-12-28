@@ -1,0 +1,23 @@
+name: Diagnose
+on:
+  push:
+    branches: [main]
+    paths: ['pipeline/run-diag.txt']
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -s -m 20 https://api.ipify.org; echo
+          for u in \
+            'https://environment.data.gov.uk/doc/bathing-water.json?_pageSize=1' \
+            'http://environment.data.gov.uk/doc/bathing-water.json?_pageSize=1' \
+            'https://environment.data.gov.uk/id/bathing-water/ukc2102-03600.json' \
+            'https://environment.data.gov.uk/doc/bathing-water-quality/stp-risk-prediction.json?_pageSize=1' \
+            'https://environment.data.gov.uk/data/bathing-water-quality/stp-risk-prediction.json?_pageSize=1' \
+            'https://environment.data.gov.uk/bwq/profiles/' \
+            'https://environment.data.gov.uk/sparql/bwq/query?query=SELECT%20*%20WHERE%20%7B%3Fs%20%3Fp%20%3Fo%7D%20LIMIT%201' \
+            'https://environment.data.gov.uk/flood-monitoring/id/stations?_limit=1' \
+            'https://environment.data.gov.uk/hydrology/id/stations.json?_limit=1' ; do
+            code=$(curl -s -m 60 -A "Mozilla/5.0 (freemere.co.uk)" -o body.txt -w "%{http_code} %{time_total}s" "$u"); echo "$code  $u"; head -c 160 body.txt | tr '\n' ' '; echo; done
+          echo "== retry after 90s"; sleep 90; curl -s -m 60 -o /dev/null -w "%{http_code}\n" 'https://environment.data.gov.uk/doc/bathing-water.json?_pageSize=1'
