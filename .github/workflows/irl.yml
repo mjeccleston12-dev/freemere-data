@@ -1,0 +1,31 @@
+# Collects bathing notices for Ireland from the Environmental Protection Agency every hour and publishes irl.json.
+# A failed run leaves the last good file in place; the site says so once that file is more than 36 hours old.
+name: Ireland swimming notices
+on:
+  schedule:
+    - cron: '41 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main, irl]
+    paths: ['pipeline/run-irl.txt']   # change this file to collect now
+concurrency:
+  group: irl
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  notices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Collect
+        run: NAMES=${{ github.ref_name == 'irl' && 'irl_names.json' || '' }} python3 pipeline/irl_poll.py
+      - name: Publish
+        run: |
+          git config user.name "mjeccleston12-dev"
+          git config user.email "365925327+mjeccleston12-dev@users.noreply.github.com"
+          git add irl*.json
+          git commit -q -m "Ireland swimming notices $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin ${{ github.ref_name }} && git push -q origin HEAD:${{ github.ref_name }} && exit 0; sleep 15; done
+          exit 1
