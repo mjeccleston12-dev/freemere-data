@@ -47,6 +47,7 @@ DATA.forEach(d=>{if(d.spot&&!PG[d.id])return;const st=S[d.id]||{items:[]},it=[];
     nd.forEach(o=>DRYLOG.unshift([iso,o.n,d.id,d.name,o.km]));
     if(nd.length)it.push([`${d.name}: dry-weather check`,nd.map(o=>`${o.n} (${o.km>=0.5?o.km+' km upstream':'close by'}) spilled after less than 1 mm of rain in the three days before`).join('; ')+'. Storm overflows are only meant to spill in heavy rain, so this is flagged for investigation. The rain figures are modelled and can miss a local shower.']);
     st.dry=dry}
+  else if(d.nomon){if(!st.nm)it.push([`${d.name}: no live check`,'No monitored storm overflow is close enough to reach this water, and smaller sewage systems may have no monitor, so Freemere no longer gives it a red, amber or green check.']);st.nm=1;delete st.lv}
   else{const fl=farmLv(d);
     if(fl==='Likely'&&st.fl!=='Likely')it.push([`${d.name}: farm runoff likely`,'Heavy rain is forecast over farmland upstream, which can raise bacteria levels for a day or two. Live sewage spill checks for Wales are coming soon.']);
     else if(!st.started)it.push([`${d.name}: following started`,'Freemere started this feed. Live sewage spill checks for Wales are coming soon; until then the feed reports farm runoff after heavy rain.']);
