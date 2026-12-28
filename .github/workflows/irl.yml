@@ -1,6 +1,7 @@
-# Collects bathing notices for Ireland from the Environmental Protection Agency every hour and publishes irl.json.
+# Every hour: bathing notices from the Environmental Protection Agency (irl.json) and river levels from the
+# Office of Public Works (irl_levels.json).
 # A failed run leaves the last good file in place; the site says so once that file is more than 36 hours old.
-name: Ireland swimming notices
+name: Ireland notices and levels
 on:
   schedule:
     - cron: '41 * * * *'
@@ -20,12 +21,17 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - name: Collect
-        run: python3 pipeline/irl_poll.py
+        run: |
+          python3 pipeline/irl_poll.py || echo FAILED=1 >> $GITHUB_ENV
+          python3 pipeline/irl_levels.py || echo FAILED=1 >> $GITHUB_ENV
       - name: Publish
         run: |
           git config user.name "mjeccleston12-dev"
           git config user.email "365925327+mjeccleston12-dev@users.noreply.github.com"
-          git add irl.json
-          git commit -q -m "Ireland swimming notices $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
-          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 15; done
+          git add irl.json; git add irl_levels.json || true
+          git commit -q -m "Ireland notices and levels $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin $GITHUB_REF_NAME && git push -q origin HEAD:$GITHUB_REF_NAME && exit 0; sleep 15; done
           exit 1
+      - name: Report a failed source
+        if: env.FAILED == '1'
+        run: exit 1
