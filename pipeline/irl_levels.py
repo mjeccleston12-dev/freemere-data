@@ -19,6 +19,8 @@ G = []
 for f in F:
     p = f['properties']
     if p.get('sensor_ref') != '0001' or p.get('err_code') not in (99, None): continue
+    # waterlevel.ie allows only stations 00001 to 41000 to be republished without express permission
+    if not str(p.get('station_ref', '')).isdigit() or not 1 <= int(p['station_ref']) <= 41000: continue
     try: v = float(p['value']); t = P(p['datetime'])
     except Exception: continue
     if not dt.timedelta(hours=-1) <= now - t <= dt.timedelta(hours=48): continue
