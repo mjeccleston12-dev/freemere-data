@@ -17,16 +17,18 @@ function spills(o,now){const out=[];
 const now=new Date(),today=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0')+'-'+String(now.getDate()).padStart(2,'0');
 const farmToday=!!(FARM&&FARM.meta&&FARM.meta.days&&FARM.meta.days[1]===today);
 function farmLv(d){const f=d.fm;if(!f||!farmToday||!FARM.r[d.id])return null;const sh=f.p+f.a,mx=Math.max(...FARM.r[d.id]);return sh>=50&&mx>=10?'Likely':sh>=30&&mx>=5?'Possible':'Unlikely'}
+// Rain over yesterday and today; 5 mm or more means Take care (same rule as app.js rainTwo).
+function rainTwo(d){const r=farmToday&&FARM.r[d.id];return r?r[0]+r[1]:null}
 function check(d){let act=0,rec=0,way=0,off=0;
   d.ov.forEach(o=>{if(o.live&&o.live.s===-1)off++;if(!o.live&&!(EV&&EV.ev[o.id]))return;let hit=null,soon=null;
     spills(o,now).forEach(([s,e])=>{const end=e||now,a=new Date(s.getTime()+o.tf*36e5),c=new Date(end.getTime()+(o.ts+48)*36e5);
       if(a<=now&&c>=now){if(!hit||c>hit.c)hit={c,e}}else if(a>now){if(!soon||a<soon)soon=a}});
     if(hit)(hit.e?rec++:act++);else if(soon)way++});
-  let level=act||rec?'red':way||off?'amber':'green';const fl=farmLv(d);
-  if(level==='green'&&(d.cls==='Poor'||fl==='Likely'))level='amber';
+  let level=act||rec?'red':way||off?'amber':'green';const fl=farmLv(d),rn=rainTwo(d);
+  if(level==='green'&&(d.cls==='Poor'||fl==='Likely'||rn>=5))level='amber';
   const why=[];if(act)why.push(`${act} overflow${act>1?'s':''} spilling now`);if(rec)why.push(`sewage from ${rec} recent spill${rec>1?'s':''} likely still in the water`);
   if(way)why.push(`sewage from ${way} spill${way>1?'s':''} on its way`);if(off)why.push(`${off} monitor${off>1?'s':''} offline`);
-  if(fl==='Likely')why.push('farm runoff likely after heavy rain');if(d.cls==='Poor')why.push('official rating Poor');
+  if(rn>=5)why.push(`about ${Math.round(rn)} mm of rain over yesterday and today`);if(fl==='Likely')why.push('farm runoff likely after heavy rain');if(d.cls==='Poor')why.push('official rating Poor');
   return{level,why,fl}}
 const cap=t=>t.charAt(0).toUpperCase()+t.slice(1);
 const H={red:'Don’t swim',amber:'Take care',green:'No sewage expected'};

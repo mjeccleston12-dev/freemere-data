@@ -1,5 +1,6 @@
 """Daily weather for Freemere's farm runoff and wind checks, from Open-Meteo (Met Office model).
 1. Rain: average over the farmland corridor of each bathing water, yesterday, today and tomorrow (farm_cells.json).
+   Waters with no farmland corridor (reservoirs, some spots) use the rain at the water itself.
 2. Wind: for each coastal bathing water (coast.json: seaward bearing, lat, lon), the next 24 hours:
    hours with onshore wind (blowing from within 60 degrees of the seaward direction), strongest onshore wind (km/h),
    mean wind speed (km/h) and mean direction the wind blows from (degrees).
