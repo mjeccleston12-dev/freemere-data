@@ -46,8 +46,10 @@ for i in range(0, len(cells), 200):
 print("fetched",round(time.time()-t0),flush=True)
 # Dry-weather check: overflows spilling now, or that started a spill in the last two days, where the
 # modelled rain at the overflow was under 1 mm on the start day and the two days before, and under 20 mm
-# over the fortnight before that (so wet-winter groundwater spills are not flagged).
-dry = {}
+# over the fortnight before that (so wet-winter groundwater spills are not flagged). Each candidate is then
+# checked against every Environment Agency rain gauge within 10 km (rain_gauges.py) and kept only when the
+# measured rain confirms it was dry, because the modelled rain can miss a local band of rain.
+cand = {}
 today = pd.Timestamp(dt.date.today())
 for u, r in S.iterrows():
     x = live.get(u)
@@ -62,7 +64,20 @@ for u, r in S.iterrows():
     a14 = s[(s.index >= t - pd.Timedelta(days=16)) & (s.index < t - pd.Timedelta(days=2))]
     if len(r3) < 3 or r3.isna().any() or len(a14) < 10: continue
     if r3.sum() < 1.0 and a14.sum() < 20.0:
-        dry[u] = [st, round(float(r3.sum()), 1), round(float(a14.sum()), 1), int(x[0] == 1)]
+        cand[u] = (st, round(float(r3.sum()), 1), int(x[0] == 1))
+print("dry: modelled rain gives", len(cand), "candidates", flush=True)
+from rain_gauges import confirm
+# exact positions of the overflows near bathing waters (from bw.json); others use the 0.1 degree rain grid
+P = pd.read_csv('ov_coords.csv', index_col='uid') if os.path.exists('ov_coords.csv') else pd.DataFrame(columns=['lat', 'lon'])
+pos = lambda u: (float(P.at[u, 'lat']), float(P.at[u, 'lon'])) if u in P.index else (float(S.at[u, 'lat']), float(S.at[u, 'lon']))
+try:
+    G = confirm({u: (*pos(u), c[0]) for u, c in cand.items()},
+                log=lambda m: print(m, flush=True))
+except Exception as e:
+    print("dry: rain gauge check failed, so no overflows are flagged:", e, flush=True); G = {}
+# [start, measured rain 3 days (mm), measured rain fortnight before (mm), spilling now, gauges used,
+#  nearest gauge km, modelled rain 3 days (mm)]
+dry = {u: [cand[u][0], g[0], g[1], cand[u][2], g[2], g[3], cand[u][1]] for u, g in G.items()}
 print("dry:", len(dry), "overflows flagged by the dry-weather check", flush=True)
 now = pd.Timestamp(dt.date.today()); days = [now + pd.Timedelta(days=1), now + pd.Timedelta(days=2)]
 rows = []

@@ -30,7 +30,7 @@ let PG={};try{PG=JSON.parse(fs.readFileSync(path.join(D,'pages.js'),'utf8').repl
 const url=id=>PG[id]?'https://freemere.co.uk/'+PG[id]:'https://freemere.co.uk/#bw-'+id;
 const OUT=J('outlook.json'),DRY=(OUT&&OUT.dry)||{};
 const dry_now=DATA.filter(d=>!d.nolive).map(d=>({d,l:d.ov.filter(o=>DRY[o.id])})).filter(x=>x.l.length)
-  .map(({d,l})=>({name:d.name,link:url(d.id),overflows:l.map(o=>({name:o.n,km:o.km,since:DRY[o.id][0],spilling_now:!!DRY[o.id][3],rain_3_days_mm:DRY[o.id][1]}))}));
+  .map(({d,l})=>({name:d.name,link:url(d.id),overflows:l.map(o=>({name:o.n,km:o.km,since:DRY[o.id][0],spilling_now:!!DRY[o.id][3],rain_3_days_mm:DRY[o.id][1],rain_measured_by_gauges:DRY[o.id][4]||0,nearest_gauge_km:DRY[o.id][5]??null}))}));
 console.log(JSON.stringify({snapshot:lv&&lv.meta.snapshot,checked:DATA.length,red:red.length,amber,
  watched_red:wr.map(r=>({name:r.name,spilling_now:r.spilling_now,recent:r.recent,link:url(r.id)})),
  newly_red:newly.map(r=>({name:r.name,spilling_now:r.spilling_now,link:url(r.id)})),no_longer_red:cleared,first_run:!prev,dry_now},null,1));
