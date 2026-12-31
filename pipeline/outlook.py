@@ -47,8 +47,8 @@ print("fetched",round(time.time()-t0),flush=True)
 # Dry-weather check: overflows spilling now, or that started a spill in the last two days, where the
 # modelled rain at the overflow was under 1 mm on the start day and the two days before, and under 20 mm
 # over the fortnight before that (so wet-winter groundwater spills are not flagged). Each candidate is then
-# checked against every Environment Agency rain gauge within 10 km (rain_gauges.py) and kept only when the
-# measured rain confirms it was dry, because the modelled rain can miss a local band of rain.
+# checked against every Environment Agency rain gauge within 10 km and the Met Office 1 km radar
+# (rain_gauges.py, radar.py) and kept only when the measured rain confirms it was dry, because the modelled rain can miss a local band of rain.
 cand = {}
 today = pd.Timestamp(dt.date.today())
 for u, r in S.iterrows():
@@ -75,9 +75,9 @@ try:
                 log=lambda m: print(m, flush=True))
 except Exception as e:
     print("dry: rain gauge check failed, so no overflows are flagged:", e, flush=True); G = {}
-# [start, measured rain 3 days (mm), measured rain fortnight before (mm), spilling now, gauges used,
-#  nearest gauge km, modelled rain 3 days (mm)]
-dry = {u: [cand[u][0], g[0], g[1], cand[u][2], g[2], g[3], cand[u][1]] for u, g in G.items()}
+# [start, measured rain 3 days (mm, most of any gauge or the radar), the same for the fortnight before,
+#  spilling now, gauges used, nearest gauge km, modelled rain 3 days (mm), radar 3 days (mm), radar fortnight (mm)]
+dry = {u: [cand[u][0], g[0], g[1], cand[u][2], g[2], g[3], cand[u][1], g[4], g[5]] for u, g in G.items()}
 print("dry:", len(dry), "overflows flagged by the dry-weather check", flush=True)
 now = pd.Timestamp(dt.date.today()); days = [now + pd.Timedelta(days=1), now + pd.Timedelta(days=2)]
 rows = []
@@ -98,6 +98,6 @@ p2 = p1 * predict(M, a[X].values) + (1 - p1) * predict(M, b[X].values)
 out = {u: [round(float(x), 2), round(float(y), 2), round(float(r1), 1), round(float(r2), 1)]
        for u, x, y, r1, r2 in zip(d1.uid, p1, p2, d1.rain, d2.rain)}
 made = dt.datetime.now().strftime('%H:%M on %d %B %Y').lstrip('0')
-json.dump(dict(meta=dict(made=made, days=[str(d.date()) for d in days], model='Met Office forecast rain via Open-Meteo'), p=out, dry=dry),
+json.dump(dict(meta=dict(made=made, days=[str(d.date()) for d in days], model='Met Office forecast rain via Open-Meteo', dry_rain='Environment Agency rain gauges and Met Office radar', credit='Contains Met Office radar data, Crown copyright, CC BY-SA 4.0'), p=out, dry=dry),
           open('outlook.json', 'w'), separators=(',', ':'))
 print(f"outlook: {len(out)} overflows, {int((p1 >= 0.5).sum())} at 50% or more tomorrow, made {made}")

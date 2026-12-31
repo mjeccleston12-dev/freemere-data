@@ -108,7 +108,7 @@ def _window(s, a, b, cover, minutes):
 
 def confirm(cands, log=print):
     """cands: {uid: (lat, lon, start 'YYYY-MM-DD HH:MM' UTC)}. Returns {uid: (rain_3d, rain_14d, n_gauges,
-    nearest_km)} for spills that the gauges confirm as dry; the rest are left out. Raises if the station
+    nearest_km, radar_3d, radar_14d)} for spills that the gauges and the Met Office radar confirm as dry; the rest are left out. Raises if the station
     list cannot be read, so the caller can publish no flags rather than unconfirmed ones."""
     if not cands:
         return {}
@@ -130,6 +130,15 @@ def confirm(cands, log=print):
             try: data[fut[f]] = f.result()
             except Exception: failed += 1
     log(f"dry gauges: {n_fm} EA flood-monitoring and {len(G) - n_fm} extra EA Hydrology rain gauges, {len(need)} within {RADIUS_KM:g} km of {len(cands)} candidates, {failed} unreadable")
+    # Met Office radar for the same windows: 15-minute images for the 72 hours, hourly for the fortnight
+    try:
+        import radar
+        win = {u: [(pd.Timestamp(st) - pd.Timedelta(hours=72), pd.Timestamp(st) + pd.Timedelta(hours=1), 15),
+                   (pd.Timestamp(st) - pd.Timedelta(days=16), pd.Timestamp(st) - pd.Timedelta(hours=72), 60)]
+               for u, (lat, lon, st) in cands.items()}
+        RAD = radar.rain({u: (lat, lon) for u, (lat, lon, st) in cands.items()}, win, log=log)
+    except Exception as e:
+        log(f"radar: failed ({e}), using rain gauges only"); RAD = {}
     ok = {}
     for u, (lat, lon, st) in cands.items():
         t = pd.Timestamp(st)
@@ -142,14 +151,18 @@ def confirm(cands, log=print):
             r14 = _window(s, t - pd.Timedelta(days=16), t - pd.Timedelta(hours=72), MIN_COVER_14D, mn)
             if r3 is None or r14 is None: continue
             r3s.append(r3); r14s.append(r14); kms.append(km)
-        if not r3s:
-            why = 'no usable gauge within %g km' % RADIUS_KM
-        elif max(r3s) >= WET_3D_MM:
-            why = f'{max(r3s):.1f} mm measured in the 72 hours before'
-        elif max(r14s) >= WET_14D_MM:
-            why = f'{max(r14s):.1f} mm measured in the fortnight before'
+        rr3, rr14 = (RAD.get(u) or [None, None])
+        a3 = r3s + ([rr3] if rr3 is not None else []); a14 = r14s + ([rr14] if rr14 is not None else [])
+        src = f"{len(r3s)} gauge(s), radar {rr3 if rr3 is not None else 'n/a'} mm"
+        if not r3s and rr3 is None:
+            why = f'no usable gauge within {RADIUS_KM:g} km and no radar'
+        elif max(a3) >= WET_3D_MM:
+            why = f'{max(a3):.1f} mm in the 72 hours before ({src})'
+        elif a14 and max(a14) >= WET_14D_MM:
+            why = f'{max(a14):.1f} mm in the fortnight before ({src})'
         else:
-            ok[u] = (round(max(r3s), 1), round(max(r14s), 1), len(r3s), min(kms))
-            why = f'confirmed dry by {len(r3s)} gauge(s), {max(r3s):.1f} mm in 72 hours'
+            ok[u] = (round(max(a3), 1), round(max(a14), 1) if a14 else None, len(r3s), min(kms) if kms else None,
+                     rr3, rr14)
+            why = f'confirmed dry: {max(a3):.1f} mm in 72 hours ({src})'
         log(f"dry gauges: {u} {st} {why}")
     return ok
