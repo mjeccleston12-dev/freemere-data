@@ -5,7 +5,7 @@ Daily data files read by [freemere.co.uk](https://freemere.co.uk), a free guide 
 - `live.json` storm overflow status, from the water companies' live feeds published through Stream (CC BY 4.0)
 - `ev.json` recent spill start and end times derived from those feeds
 - `env.json` Environment Agency bathing water pollution risk forecasts and river levels (Open Government Licence)
-- `outlook.json` forecast rainfall (Open-Meteo)
+- `outlook.json` forecast rainfall (Open-Meteo) and the dry-weather check, which confirms each flagged spill against Environment Agency rain gauges (Open Government Licence) and Met Office radar. Contains Met Office radar data, Crown copyright, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 Updated each morning. Please credit Freemere and link to freemere.co.uk if you reuse these files.
 
