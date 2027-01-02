@@ -1,6 +1,6 @@
 # Every hour: bathing notices from the Environmental Protection Agency (irl.json) and river levels from the
 # Office of Public Works (irl_levels.json). Once a day: confirmed blue-green algae in Northern Ireland (algae.json).
-# A failed run leaves the last good file in place; the site says so once that file is more than 36 hours old.
+# A failed source leaves the last good file in place; the site says so once that file is more than 36 hours old.
 name: Ireland notices and levels
 on:
   schedule:
@@ -22,9 +22,9 @@ jobs:
       - uses: actions/checkout@v5
       - name: Collect
         run: |
-          python3 pipeline/irl_poll.py || echo FAILED=1 >> $GITHUB_ENV
-          python3 pipeline/irl_levels.py || echo FAILED=1 >> $GITHUB_ENV
-          python3 pipeline/algae.py || echo FAILED=1 >> $GITHUB_ENV
+          python3 pipeline/irl_poll.py || echo "::warning::irl_poll.py failed, keeping the last irl.json"
+          python3 pipeline/irl_levels.py || echo "::warning::irl_levels.py failed, keeping the last irl_levels.json"
+          python3 pipeline/algae.py || echo "::warning::algae.py failed, keeping the last algae.json"
       - name: Publish
         run: |
           git config user.name "mjeccleston12-dev"
@@ -33,6 +33,19 @@ jobs:
           git commit -q -m "Ireland notices and levels $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
           for i in 1 2 3; do git pull -q --rebase origin $GITHUB_REF_NAME && git push -q origin HEAD:$GITHUB_REF_NAME && exit 0; sleep 15; done
           exit 1
-      - name: Report a failed source
-        if: env.FAILED == '1'
-        run: exit 1
+      # A source that is down for an hour or two is only a warning. The run fails (and GitHub emails)
+      # once a file is stale: notices or levels over 12 hours old, algae over 48 hours old.
+      - name: Report a stale source
+        run: |
+          python3 - <<'PY'
+          import json, datetime as dt, sys
+          now = dt.datetime.now(dt.timezone.utc); bad = []
+          for f, h in (('irl.json', 12), ('irl_levels.json', 12), ('algae.json', 48)):
+              try: at = dt.datetime.strptime(json.load(open(f))['at'], '%Y-%m-%dT%H:%MZ').replace(tzinfo=dt.timezone.utc)
+              except Exception as e: bad.append(f'{f} unreadable ({e})'); continue
+              age = (now - at).total_seconds() / 3600
+              print(f'{f} {age:.1f} hours old')
+              if age > h: bad.append(f'{f} is {age:.0f} hours old (limit {h})')
+          for b in bad: print('::error::' + b)
+          sys.exit(1 if bad else 0)
+          PY
